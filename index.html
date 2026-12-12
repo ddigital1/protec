@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abogados en Directo | Soporte legal y Protección Civil en San Luis Potosí y Villa de Reyes</title>
+  <meta name="description" content="Abogado + especialista en Protección Civil en tu planta en menos de 60 min. REPSE, STPS, NOMs e inspecciones en Parque Industrial Logistik, Villa de Reyes y San Luis Potosí." />
+
+  <!-- TODO: reemplaza por la URL real del sitio -->
+  <link rel="canonical" href="https://tusitio.com/" />
+  <link rel="icon" href="assets/logo-leon.png" type="image/png" />
+
+  <!-- Open Graph (WhatsApp y redes). TODO: aloja la imagen en tu dominio, ideal 1200x630 -->
+  <meta property="og:title" content="Abogados en Directo | Soporte legal + Protección Civil" />
+  <meta property="og:description" content="Si llega STPS, REPSE o Protección Civil, tu planta no se detiene. Abogado + especialista en piso en menos de 60 min en Villa de Reyes y SLP." />
+  <meta property="og:image" content="https://raw.githubusercontent.com/ddigital1/asesoria/main/images/cierre111.jpg" />
+  <meta property="og:image:alt" content="Abogados en Directo — Alianza Jurídica y Eficiencia Operativa" />
+  <meta property="og:url" content="https://tusitio.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="Abogados en Directo" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Abogados en Directo | Soporte legal + Protección Civil" />
+  <meta name="twitter:description" content="REPSE, NOMs, Protección Civil y defensa en sitio para plantas en Villa de Reyes y SLP. Autodiagnóstico en 2 minutos." />
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/ddigital1/asesoria/main/images/cierre111.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // Animaciones por scroll solo si hay JS; si app.js no arranca en 3 s, el contenido se muestra igual
+    document.documentElement.classList.add("js-anim");
+    setTimeout(function () {
+      if (!document.documentElement.classList.contains("js-ready")) {
+        document.documentElement.classList.remove("js-anim");
+      }
+    }, 3000);
+  </script>
+</head>
+<body data-stripe="off">
+  <!--
+    FRANJA DE PRECAUCIÓN (amarillo y negro, bajo el hero y arriba del pie de página)
+    data-stripe en <body>:  "on" animada  ·  "static" fija, sin movimiento  ·  "off" apagada
+    Vista previa sin editar: abre la página con ?stripe=off, ?stripe=static o ?stripe=on
+    Grosor y altura: variables --stripe-h y --stripe-band al final de styles.css
+  -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <img
+          src="assets/logo-leon.png"
+          alt="Abogados en Directo"
+          class="brand-logo"
+          width="44"
+          height="44"
+          loading="eager"
+        />
+        <span>
+          <strong>Abogados en Directo</strong>
+          <small>& Firmas Asociadas</small>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        id="menuToggle"
+        class="menu-toggle"
+        aria-label="Abrir o cerrar menú de navegación"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="menu-toggle__lines" aria-hidden="true"></span>
+      </button>
+
+      <nav id="navMenu" class="nav-links" aria-label="Navegación principal">
+        <a href="#problemas">Qué resolvemos</a>
+        <a href="#diagnostico">Autodiagnóstico</a>
+        <a href="#modelo">Cómo trabajamos</a>
+        <a href="#agendar-cita" class="btn btn-primary btn-sm nav-cta">Diagnóstico 60 min</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. HERO: promesa, tiempo y acción -->
+    <!--
+      FONDOS ANIMADOS (secciones azules)
+      data-bg acepta, separados por espacio:  grid  video  pattern
+        grid     cuadrícula con bolitas que la recorren
+        video    video de fondo (vdo/empresa.mp4)
+        pattern  foto con patrón repetido (assets/patron-de-maya-metalica.avif)
+      Ejemplos: data-bg="grid"   data-bg="grid video"   data-bg="grid pattern"
+      Para probar sin editar: abre la página con ?bg=video, ?bg=pattern, ?bg=grid o ?bg=none
+      Opcionales: data-bg-shade="0.7" (oscurece el video o patrón, de 0 a 1)
+                  data-bg-pattern-size="320px" (tamaño del mosaico)
+                  data-bg-video-mobile="on" (permite el video en celular)
+    -->
+    <section class="hero" data-bg="grid video">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">Corredor Industrial · Villa de Reyes y San Luis Potosí</span>
+          <h1>Si llega STPS, REPSE o Protección Civil, tu planta no se detiene</h1>
+          <p class="lead">
+            Abogado + especialista en Protección Civil en tu planta en menos de 60 min. Revisamos tus expedientes antes que la autoridad y te entregamos 1 página: qué falla, qué riesgo tiene y 3 pasos para corregirlo.
+          </p>
+          <div class="hero-actions">
+            <a href="#diagnostico" class="btn btn-primary btn-hero">Evaluar mi planta (2 min)</a>
+            <a href="https://wa.me/524445760050?text=Hola%2C%20me%20interesa%20informaci%C3%B3n%20para%20planta%20en%20Parque%20Industrial%20Logistik%20%2F%20SLP." class="btn btn-secondary js-wa-link" target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
+          </div>
+          <div class="sla-strip" role="list">
+            <div class="sla-item" role="listitem">
+              <strong>Menos de 60 min</strong>
+              <span>Presencia en Villa de Reyes</span>
+            </div>
+            <div class="sla-item" role="listitem">
+              <strong>Menos de 2 h</strong>
+              <span>Respuesta urgente RH</span>
+            </div>
+            <div class="sla-item" role="listitem">
+              <strong>Menos de 24 h</strong>
+              <span>Contratos estándar</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Dos formas de empezar sin costo">
+          <h2>Dos formas de empezar sin costo</h2>
+          <ul class="clean-list">
+            <li>
+              <strong>Diagnóstico Legal Preventivo (60 min):</strong> revisión focalizada de REPSE/STPS, actas, contratos o protocolos, con Semáforo de Riesgos accionable. <a href="#diagnostico-60">Ver qué incluye</a>
+            </li>
+            <li>
+              <strong>Clínica de Salud Jurídica (salario emocional):</strong> orientación legal gratuita para colaboradores en temas familiares, sucesorios, deudas o civiles, con secreto profesional.
+            </li>
+          </ul>
+          <a href="#agendar-cita" class="btn btn-primary">Agendar mi sesión</a>
+          <p class="muted">Sin trámites complejos de alta de proveedor para iniciar.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. AUTODIAGNÓSTICO: el gancho interactivo, arriba -->
+    <section id="diagnostico" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="print-only print-letterhead">
+            <div class="print-brand">
+              <img src="assets/logo-leon.png" alt="Logo Firmas Asociadas" class="print-logo" />
+              <div>
+                <strong>Abogados en Directo | Protección Civil</strong>
+                <span>Firmas Asociadas Soluciones Jurídicas</span>
+              </div>
+            </div>
+            <div class="print-meta">
+              <span>Planta / Empresa: ___________________________</span>
+              <span>Corredor Industrial San Luis Potosí</span>
+            </div>
+          </div>
+          <span class="eyebrow">Checklist técnico · 2 minutos</span>
+          <h2>Autodiagnóstico rápido: 5 puntos críticos</h2>
+          <p>Marca lo que tu planta ya tiene cubierto hoy y calcula tu nivel de exposición ante una inspección.</p>
+        </div>
+
+        <div class="diagnostic-box">
+          <form id="checklistForm" class="checklist-grid">
+            <label class="check-item">
+              <input type="checkbox" data-weight="20" />
+              <span>
+                <strong>1. Expediente REPSE cruzado</strong>
+                <small>Expediente mensual vigente (SAT, IMSS, INFONAVIT, CFDI de nómina y REPSE) de comedor, limpieza, vigilancia, mantenimiento y transporte.</small>
+              </span>
+            </label>
+            <label class="check-item">
+              <input type="checkbox" data-weight="20" />
+              <span>
+                <strong>2. Actas administrativas y DC-3 con valor probatorio</strong>
+                <small>Constancias y actas por falta de EPP con formalidades de modo, tiempo, lugar y testigos.</small>
+              </span>
+            </label>
+            <label class="check-item">
+              <input type="checkbox" data-weight="20" />
+              <span>
+                <strong>3. Concordancia PIPC y NOMs-STPS</strong>
+                <small>Programa Interno de Protección Civil alineado con comisiones mixtas, NOM-004 (maquinaria) y NOM-005 (químicos).</small>
+              </span>
+            </label>
+            <label class="check-item">
+              <input type="checkbox" data-weight="20" />
+              <span>
+                <strong>4. Protocolo legal de recepción de inspectores</strong>
+                <small>Procedimiento escrito para caseta, RH y EHS sobre verificación de la orden y reservas en acta circunstanciada.</small>
+              </span>
+            </label>
+            <label class="check-item">
+              <input type="checkbox" data-weight="20" />
+              <span>
+                <strong>5. Contratos y permisos de trabajo seguro de contratistas</strong>
+                <small>Deslinde de responsabilidad civil/penal y bitácoras diarias para maniobras o mantenimiento en planta.</small>
+              </span>
+            </label>
+          </form>
+
+          <div class="status-panel" aria-live="polite">
+            <div class="gauge" data-risk="none" aria-hidden="true">
+              <svg viewBox="0 0 200 122" focusable="false">
+                <path class="gauge-track" d="M20 100 A80 80 0 0 1 180 100" pathLength="100" />
+                <path class="gauge-fill" d="M20 100 A80 80 0 0 1 180 100" pathLength="100" />
+                <line class="gauge-tick" x1="78.4" y1="33.4" x2="72.2" y2="14.4" />
+                <line class="gauge-tick" x1="156.6" y1="58.9" x2="172.8" y2="47.1" />
+                <text class="gauge-num" id="gaugeNum" x="100" y="96" text-anchor="middle">0</text>
+                <text class="gauge-label" x="100" y="115" text-anchor="middle">de 100 pts cubiertos</text>
+              </svg>
+            </div>
+            <div class="status-top">
+              <span id="semaforoBadge" class="semaforo semaforo-neutro">Semáforo: marca los puntos que ya cumples</span>
+              <strong id="scoreText">0 / 100 pts cubiertos</strong>
+            </div>
+            <p id="semaforoDesc">
+              Marca las casillas de la izquierda y te mostramos tu nivel de riesgo al instante.
+            </p>
+
+            <div class="semaforo-box" aria-label="Ejemplo de entregable Semáforo de Riesgos">
+              <div class="semaforo-box__top">
+                <span class="semaforo-box__label">Entregable: Semáforo de Riesgos</span>
+                <div class="semaforo-pills" role="group" aria-label="Ver ejemplo por nivel de riesgo">
+                  <button type="button" class="pill pill--red" data-risk="alto" aria-pressed="false">Alto</button>
+                  <button type="button" class="pill pill--amber" data-risk="medio" aria-pressed="false">Medio</button>
+                  <button type="button" class="pill pill--green" data-risk="bajo" aria-pressed="false">Controlado</button>
+                </div>
+              </div>
+              <p class="semaforo-box__detail" id="semaforoDetail">
+                Toca un nivel para ver qué suele encontrarse en cada caso.
+              </p>
+            </div>
+
+            <div class="status-actions">
+              <button type="button" id="resetChecklistBtn" class="btn btn-secondary btn-sm">Restablecer</button>
+              <button type="button" id="printPdfBtn" class="btn btn-secondary btn-sm">Descargar / Imprimir (PDF)</button>
+              <a href="#agendar-cita" id="sendStatusBtn" class="btn btn-primary btn-sm">Agendar con este resultado</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Solo para impresión / PDF -->
+      <div class="print-only print-footer-report">
+        <div class="print-grid">
+          <div>
+            <h4>Ruta sugerida tras tu autodiagnóstico</h4>
+            <ul>
+              <li><strong>0 a 40 pts (Rojo):</strong> priorizar auditoría documental REPSE / STPS y revisión del PIPC antes de recibir visita inspectiva.</li>
+              <li><strong>60 a 80 pts (Amarillo):</strong> actualizar actas de comisiones mixtas, constancias DC-3 y protocolos de recepción en caseta.</li>
+              <li><strong>100 pts (Verde):</strong> mantener revisión mensual cruzada y simulacros trimestrales de respuesta.</li>
+            </ul>
+            <p class="print-disclaimer">
+              * Este autodiagnóstico es una herramienta de referencia operativa y no sustituye una auditoría formal en sitio.
+            </p>
+          </div>
+
+          <div class="print-contact-card">
+            <div class="print-contact-info">
+              <span class="eyebrow">SOPORTE EN PLANTA • SLP</span>
+              <h4>Abogados en Directo</h4>
+              <p><strong>Lic. David Galarza</strong><br />Firmas Asociadas Soluciones Jurídicas</p>
+              <p class="print-contact-lines">
+                <strong>WhatsApp:</strong> 444 576 0050<br />
+                <strong>Correo:</strong> buhojuridico@outlook.es
+              </p>
+              <p class="print-cta-text">Escanea el QR para agendar tu Diagnóstico de 60 min.</p>
+            </div>
+            <div class="print-qr-box">
+              <!-- El JS reemplaza este QR por el generado en pantalla; assets/qr.png queda como respaldo -->
+              <img id="print-qr-img" src="assets/qr.png" alt="QR WhatsApp" class="print-qr-img" />
+              <span>WhatsApp directo</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2b. IMPACTO: gráficas animadas (datos oficiales + simulación editable) -->
+    <section id="impacto" class="section impact" data-bg="grid video" data-bg-balls="soft" aria-labelledby="impacto-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Lo que está en juego</span>
+          <h2 id="impacto-title">Lo que cuesta una inspección cuando te encuentra sin respaldo</h2>
+          <p>Cifras oficiales de registros y multas, más una simulación con los números de tu planta.</p>
+        </div>
+
+        <div class="impact-grid">
+          <!-- Gráfica 1: registros cancelados -->
+          <article class="impact-panel impact-panel--a" aria-labelledby="impactATitle">
+            <h3 id="impactATitle">Empresas que ya perdieron su respaldo</h3>
+            <p class="impact-big">
+              <span id="lostCount" class="impact-num">51,000</span><span class="impact-plus" aria-hidden="true">+</span>
+            </p>
+            <p class="impact-caption">
+              registros REPSE cancelados por la STPS en 2025 por incumplimientos detectados. Cada cuadro apagado equivale a 1,000 registros.
+            </p>
+            <div id="lights" class="lights" aria-hidden="true"></div>
+            <p class="impact-good">Más de 13,000 empresas regularizaron su situación y regresaron al registro.</p>
+            <div class="impact-stats">
+              <div>
+                <strong id="plannedCount">38,455</strong>
+                <span>revisiones de inspección programadas para 2026</span>
+              </div>
+              <div>
+                <strong>≈<span id="perDayCount">154</span></strong>
+                <span>por día hábil, repartidas en 250 días</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Gráfica 2: multas y paro de producción -->
+          <article class="impact-panel impact-panel--b" aria-labelledby="impactBTitle">
+            <h3 id="impactBTitle">Cuánto cuesta que la inspección te detenga la planta</h3>
+
+            <div class="sim-controls">
+              <label class="sim-field">
+                <span>Horas de paro: <output id="hoursOut" for="stopHours">8 h</output></span>
+                <input type="range" id="stopHours" min="1" max="48" value="8" />
+              </label>
+              <label class="sim-field">
+                <span>Producción por hora (MXN) <small>valor de ejemplo: usa el de tu planta</small></span>
+                <input type="number" id="ratePerHour" min="0" max="100000000" step="5000" value="100000" inputmode="numeric" />
+              </label>
+            </div>
+
+            <div id="impactAlert" class="impact-alert" aria-hidden="true">Línea operando con normalidad</div>
+            <div id="stopStrip" class="stop-strip" aria-hidden="true"></div>
+            <p class="strip-legend">
+              <span class="dot dot--run"></span> Operando
+              <span class="dot dot--stop"></span> Detenida
+              <span class="strip-note">Cada cuadro es 1 hora, a partir de que llega la inspección.</span>
+            </p>
+
+            <div class="sim-out">
+              <div>
+                <span>Producción detenida</span>
+                <strong id="lossMoney">$800,000</strong>
+              </div>
+              <div>
+                <span>Horas sin producir</span>
+                <strong id="lossHours">8 h</strong>
+              </div>
+            </div>
+
+            <div class="fines">
+              <h4>Multas posibles</h4>
+              <div class="fine-row" data-min-uma="50" data-max-uma="1000">
+                <div class="fine-head">
+                  <strong>Protección Civil de SLP</strong>
+                  <span class="fine-amount">$5,866 – $117,310</span>
+                </div>
+                <div class="fine-track"><span class="fine-range"></span></div>
+                <small>Incumplir las disposiciones de la autoridad (Ley del Sistema de Protección Civil del Estado, art. 67). También prevé clausura temporal o definitiva.</small>
+              </div>
+              <div class="fine-row" data-key="sys" data-min-uma="250" data-max-uma="5000">
+                <div class="fine-head">
+                  <strong>Seguridad y salud (STPS)</strong>
+                  <span class="fine-amount">$29,328 – $586,550</span>
+                </div>
+                <div class="fine-track"><span class="fine-range"></span></div>
+                <small>No observar las normas de seguridad y salud en el trabajo (Ley Federal del Trabajo, art. 994 fr. V).</small>
+              </div>
+              <div class="fine-row" data-min-uma="2000" data-max-uma="50000">
+                <div class="fine-head">
+                  <strong>Contratista sin REPSE</strong>
+                  <span class="fine-amount">$234,620 – $5,865,500</span>
+                </div>
+                <div class="fine-track"><span class="fine-range"></span></div>
+                <small>Contratar servicios especializados con un proveedor sin registro REPSE (Ley Federal del Trabajo).</small>
+              </div>
+              <p class="fine-scale">Escala común: el extremo derecho de cada barra equivale a <span id="scaleMax">$5,865,500</span> (50,000 UMA). UMA 2026: $117.31.</p>
+            </div>
+
+            <div class="total">
+              <div class="total-bar" aria-hidden="true"><span id="totalFine" class="total-fine"></span><span id="totalLoss" class="total-loss"></span></div>
+              <p id="totalText" aria-live="polite">Con la multa máxima por seguridad y salud ($586,550) y 8 h de paro ($800,000), el golpe suma $1,386,550.</p>
+            </div>
+
+            <button type="button" id="replaySim" class="btn btn-secondary btn-sm">Repetir simulación</button>
+          </article>
+        </div>
+
+        <div class="impact-cta">
+          <p>Revisa tu planta antes de que lo haga la autoridad.</p>
+          <a href="#agendar-cita" class="btn btn-primary">Agendar diagnóstico de 60 min</a>
+          <a href="#diagnostico" class="btn btn-secondary">Hacer el autodiagnóstico</a>
+        </div>
+
+        <details class="impact-sources">
+          <summary>Fuentes y supuestos</summary>
+          <ul>
+            <li>UMA 2026 de $117.31 diarios, vigente desde el 1 de febrero de 2026: <a href="https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf" target="_blank" rel="noopener noreferrer">INEGI</a>.</li>
+            <li>Más de 51 mil registros REPSE cancelados en 2025 y más de 13 mil empresas que regularizaron su situación: STPS, según <a href="https://lucesdelsiglo.com/2026/09/30/secretaria-del-trabajo-cancela-mas-de-51-mil-registros-del-repse-negocios/" target="_blank" rel="noopener noreferrer">Luces del Siglo</a> (30 de septiembre de 2026).</li>
+            <li>38,455 revisiones programadas para 2026: Programa de Inspección 2026, según <a href="https://www.ventuknomina.com/blog/stps-38455-inspecciones-laborales-2026" target="_blank" rel="noopener noreferrer">Ventuk</a>. El promedio por día hábil es 38,455 ÷ 250, cálculo propio.</li>
+            <li>Multa de 50 a 1,000 UMA, clausura y suspensión: art. 67 de la <a href="https://normas.cndh.org.mx/Documentos/San%20Luis%20Potos%C3%AD/Ley_SPCE_SLP.pdf" target="_blank" rel="noopener noreferrer">Ley del Sistema de Protección Civil del Estado de San Luis Potosí</a>.</li>
+            <li>Multa de 250 a 5,000 UMA por no observar normas de seguridad y salud (LFT, art. 994 fr. V) y de 2,000 a 50,000 UMA por contratar servicios especializados sin registro REPSE: <a href="https://idconline.mx/laboral/2026/02/18/cual-es-la-multa-por-contratar-servicios-especializados-a-empresas-sin-registro-repse" target="_blank" rel="noopener noreferrer">IDC</a>.</li>
+            <li>El monto final lo fija la autoridad según gravedad, reincidencia y capacidad económica. La producción por hora y las horas de paro son un ejemplo editable, no una estadística.</li>
+            <li>No existe una cifra pública del total de plantas sin Protección Civil y abogado; los registros REPSE cancelados son el dato oficial más cercano.</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- 3. QUÉ RESUELVE: situación → acción → entregable → tiempo -->
+    <section id="problemas" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Qué resolvemos</span>
+          <h2>Si te enfrentas a este problema, este es nuestro plan de acción.</h2>
+          <p>Situaciones reales de planta, como lo resolvemos y lo que recibes por escrito.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="problem-table">
+            <thead>
+              <tr>
+                <th scope="col">Si te pasa esto</th>
+                <th scope="col">Lo que hacemos</th>
+                <th scope="col">Lo que recibes</th>
+                <th scope="col">Tiempo</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" data-label="Si te pasa esto">Llega una inspección sorpresa de STPS o Protección Civil</th>
+                <td data-label="Lo que hacemos">Abogado + especialista en piso: acompañamos la recepción, verificamos la orden y asentamos reservas en el acta.</td>
+                <td data-label="Lo que recibes">Acta circunstanciada con reservas y dictamen de 1 página</td>
+                <td data-label="Tiempo">Menos de 60 min en Villa de Reyes</td>
+              </tr>
+              <tr>
+                <th scope="row" data-label="Si te pasa esto">Un contratista sufre un accidente en nave o maniobra</th>
+                <td data-label="Lo que hacemos">Intervención jurídica en sitio; revisión de contrato, deslindes, permisos de trabajo seguro y bitácoras.</td>
+                <td data-label="Lo que recibes">Semáforo de Riesgo, impacto y 3 pasos para resolver</td>
+                <td data-label="Tiempo">Menos de 60 min en Villa de Reyes</td>
+              </tr>
+              <tr>
+                <th scope="row" data-label="Si te pasa esto">Tienes un despido o un conflicto laboral urgente en RH</th>
+                <td data-label="Lo que hacemos">Orientación inmediata al área de RH y ruta de actuación por escrito.</td>
+                <td data-label="Lo que recibes">Ruta de acción clara para RH</td>
+                <td data-label="Tiempo">Respuesta en menos de 2 h</td>
+              </tr>
+              <tr>
+                <th scope="row" data-label="Si te pasa esto">Un contrato (transporte, comedor, mantenimiento) sin revisar</th>
+                <td data-label="Lo que hacemos">Revisión y ajuste de cláusulas de responsabilidad, confidencialidad y entregables trazables (REPSE).</td>
+                <td data-label="Lo que recibes">Contrato revisado con observaciones priorizadas</td>
+                <td data-label="Tiempo">Menos de 24 h (contratos estándar)</td>
+              </tr>
+              <tr>
+                <th scope="row" data-label="Si te pasa esto">No sabes si tu expediente REPSE, tus actas o tu PIPC aguantan una revisión</th>
+                <td data-label="Lo que hacemos">Auditoría preventiva (STPS, SAT, IMSS, REPSE) y simulacro de inspección en piso de 2 horas.</td>
+                <td data-label="Lo que recibes">Semáforo de Riesgos con 3 pasos exactos para corregir</td>
+                <td data-label="Tiempo">Diagnóstico de 60 min · simulacro de 2 h</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="timeline" aria-label="Tiempos de respuesta">
+          <h3>Qué tan rápido respondemos</h3>
+          <div class="timeline-rail">
+            <div class="timeline-track"><span class="timeline-fill"></span></div>
+            <ol class="timeline-points">
+              <li style="--x: 12%">
+                <span class="timeline-dot"></span>
+                <strong class="timeline-num" data-count="60" data-unit=" min">60 min</strong>
+                <span>Presencia en Villa de Reyes</span>
+              </li>
+              <li style="--x: 46%">
+                <span class="timeline-dot"></span>
+                <strong class="timeline-num" data-count="2" data-unit=" h">2 h</strong>
+                <span>Respuesta urgente a RH</span>
+              </li>
+              <li style="--x: 86%">
+                <span class="timeline-dot"></span>
+                <strong class="timeline-num" data-count="24" data-unit=" h">24 h</strong>
+                <span>Contratos estándar</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <p class="table-cta">
+          <a href="#diagnostico" class="btn btn-primary">Evaluar mi planta (2 min)</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- 3b. SERVICIO 1: qué incluye el diagnóstico de 60 min -->
+    <section id="diagnostico-60" class="section svc" aria-labelledby="svc-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Diagnóstico legal preventivo</span>
+          <h2 id="svc-title">Tus 60 minutos, minuto a minuto</h2>
+          <p>
+            Sin costo y sin trámites de alta de proveedor. Llegamos con el abogado y el especialista en Protección Civil, y te quedas con un plan, no con una presentación.
+          </p>
+        </div>
+
+        <div id="agenda" class="agenda">
+          <div class="agenda-top">
+            <strong id="agendaMin">60</strong>
+            <span>minutos en total</span>
+          </div>
+          <div class="agenda-bar" aria-hidden="true">
+            <span class="agenda-seg" style="--m: 10; --start: 0s"><i class="agenda-fill"></i></span>
+            <span class="agenda-seg" style="--m: 25; --start: 0.5s"><i class="agenda-fill"></i></span>
+            <span class="agenda-seg agenda-seg--pc" style="--m: 15; --start: 1.75s"><i class="agenda-fill"></i></span>
+            <span class="agenda-seg" style="--m: 10; --start: 2.5s"><i class="agenda-fill"></i></span>
+          </div>
+          <ol class="agenda-steps">
+            <li style="--m: 10; --start: 0s">
+              <b>10 min</b>
+              <strong>Contexto y documentos</strong>
+              <span>Tu giro, tus contratistas y la última visita de una autoridad.</span>
+              <em>Abogado</em>
+            </li>
+            <li style="--m: 25; --start: 0.5s">
+              <b>25 min</b>
+              <strong>Revisión documental</strong>
+              <span>Muestra de expedientes REPSE, actas y DC-3, contratos de contratistas y protocolo de caseta.</span>
+              <em>Abogado</em>
+            </li>
+            <li class="agenda-pc" style="--m: 15; --start: 1.75s">
+              <b>15 min</b>
+              <strong>Recorrido en piso</strong>
+              <span>Rutas de evacuación, extintores, señalización y brigadas, frente a tu Programa Interno.</span>
+              <em>Especialista en Protección Civil</em>
+            </li>
+            <li style="--m: 10; --start: 2.5s">
+              <b>10 min</b>
+              <strong>Semáforo y plan</strong>
+              <span>Qué falla, cuánto podría costar y los 3 pasos para corregirlo.</span>
+              <em>Abogado y especialista</em>
+            </li>
+          </ol>
+        </div>
+
+        <div class="cards-2 svc-cols">
+          <article class="card">
+            <h3>Lo que recibes</h3>
+            <p class="svc-sub">Un dictamen de 1 página, 48 h hábiles después de la sesión.</p>
+            <!-- TODO: confirma que el plazo de 48 h hábiles es el que quieres prometer -->
+            <ul class="svc-list">
+              <li>Semáforo para cada uno de los 5 puntos del autodiagnóstico.</li>
+              <li>Exposición estimada: rango de multa en UMA y horas de paro que cada hallazgo podría provocar.</li>
+              <li>3 pasos priorizados, con responsable y plazo sugerido.</li>
+              <li>Hoja de 1 página, "Primeros 15 minutos de una inspección", lista para la caseta.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Si nos Visitas - Lo que conviene traer</h3>
+            <p class="svc-sub">Todo es opcional: lo que falte también cuenta como hallazgo.</p>
+            <ul class="svc-list">
+              <li>Expediente mensual REPSE de un contratista (comedor, limpieza, vigilancia, mantenimiento o transporte).</li>
+              <li>2 o 3 actas administrativas recientes y tus constancias DC-3.</li>
+              <li>Programa Interno de Protección Civil y actas de la Comisión Mixta.</li>
+              <li>Protocolo de recepción de inspectores, si existe.</li>
+              <li>Un contrato con un contratista.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="cred">
+          <h3>Quién te atiende</h3>
+          <div class="cred-grid">
+            <article class="cred-card">
+              <p class="cred-big"><strong data-count="10">10</strong><span>+ años</span></p>
+              <h4>Especialista en Protección Civil</h4>
+              <!-- TODO: agrega el nombre de la certificación o registro estatal que lo respalda -->
+              <p>Certificado  con práctica de campo como director de Protección Civil de municipio aledaño: sabe qué revisa la autoridad porque estuvo del otro lado.</p>
+            </article>
+            <article class="cred-card">
+              <p class="cred-big"><strong data-count="20">20</strong><span> años de carrera judicial</span></p>
+              <h4>3 exjueces del Poder Judicial del estado de SLP</h4>
+              <!-- TODO: confirma si es el Poder Judicial del Estado o de la Federación y el consentimiento de cada uno para mencionarlo -->
+              <p>Valoraron actas, expedientes y pruebas desde el estrado. Saben cuáles se sostienen.</p>
+            </article>
+            <article class="cred-card">
+              <p class="cred-big"><strong data-count="30">30</strong><span> años de litigio</span></p>
+              <h4>3 abogados postulantes</h4>
+              <p>Dos especialistas en amparo, para clausuras y resoluciones; otro en comercio internacional, para plantas que importan o exportan.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="paths">
+          <h3>Después del diagnóstico, tú eliges</h3>
+          <div class="cards-2">
+            <article class="card path-card">
+              <h4>Por evento</h4>
+              <p>Cuando surge algo concreto: una inspección, un accidente de contratista, un contrato o un acta. Paquete cerrado, cotizado antes de empezar.</p>
+            </article>
+            <article class="card path-card">
+              <h4>Iguala mensual</h4>
+              <p>Cuando prefieres prevenir: revisión mensual cruzada, simulacros, línea de respuesta y tablero trimestral para RH. Cuota fija según tu plantilla.</p>
+            </article>
+          </div>
+          <p class="muted">Cotizamos en tu sesión, según plantilla y nivel de riesgo. Continuar es opcional.</p>
+        </div>
+
+        <p class="svc-cta">
+          <a href="#agendar-cita" class="btn btn-primary btn-hero">Agendar mi diagnóstico de 60 min</a>
+          <a href="https://wa.me/524445760050?text=Hola%2C%20me%20interesa%20informaci%C3%B3n%20para%20planta%20en%20Parque%20Industrial%20Logistik%20%2F%20SLP." class="btn btn-secondary js-wa-link" target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- 4.  POR QUÉ ABOGADO + ESPECIALISTA PC -->
+    <section id="dupla" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Por qué dos especialistas</span>
+          <h2>Abogado + especialista en Protección Civil, en la misma línea</h2>
+          <p>
+            El especialista técnico previene el accidente y cumple con NOMs y Programa Interno de Protección Civil; el abogado deja documentados los procesos y te defiende en inspección, juicio o clausura.
+          </p>
+        </div>
+        <div class="cards-3">
+          <article class="card">
+            <h3>1. De la NOM al juicio laboral o penal</h3>
+            <p>Alineamos actas de Comisión Mixta, DC-3 y registros de EPP para que conserven valor probatorio ante accidentes o despidos.</p>
+          </article>
+          <article class="card">
+            <h3>2. Recepción de inspecciones STPS y PC</h3>
+            <p>Capacitamos a caseta, RH y EHS para verificar órdenes, exhibir documentos y asentar objeciones antes de firmar actas.</p>
+          </article>
+          <article class="card">
+            <h3>3. Contratistas dentro de planta</h3>
+            <p>Reforzamos contratos, deslindes y permisos de trabajo seguro ante accidentes de proveedores externos en nave o maniobras.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. TRABAJAMOS CON TU ÁREA LEGAL (versión corta) -->
+    <section id="empatia" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Trabajo en equipo</span>
+          <h2>Trabajamos con tu área legal, no en lugar de ella</h2>
+          <p>
+            Si ya tienes departamento jurídico o despacho corporativo, damos una segunda opinión técnica y te entregamos por escrito la ruta de solución para que tu equipo decida cómo ejecutarla.
+          </p>
+        </div>
+
+        <div class="cards-3">
+          <article class="card">
+            <h3>Segunda opinión técnica</h3>
+            <p>Detectamos focos rojos en contratos REPSE, actas o protocolos ante STPS y Protección Civil sin generar fricción interna.</p>
+          </article>
+          <article class="card">
+            <h3>Ruta lista para tu equipo</h3>
+            <p>Entregamos el mapa técnico de acción sin costo si tu equipo legal prefiere implementarlo en casa.</p>
+          </article>
+          <article class="card">
+            <h3>Apoyo operativo inmediato</h3>
+            <p>Si tu área legal está saturada o hay una contingencia en piso, entramos en acción junto con especialistas en Protección Civil.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CÓMO OPERAMOS -->
+    <section id="modelo" class="section" data-bg="grid video">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Cómo trabajamos</span>
+          <h2>Métricas industriales, cero lenguaje de abogado y tarifas predecibles</h2>
+        </div>
+        <div class="cards-2">
+          <article class="card">
+            <h3>SLA por escrito y "cero lenguaje de abogado"</h3>
+            <p>Dictámenes ejecutivos de máximo 1 página con Semáforo de Riesgo, impacto operativo/financiero y 3 pasos exactos para resolver.</p>
+          </article>
+          <article class="card">
+            <h3>Simulacros de inspección con autorización</h3>
+            <p>Evaluación práctica en piso de 2 horas que simula inspecciones de STPS y Protección Civil para detectar fallas antes de que lleguen a la autoridad.</p>
+          </article>
+          <article class="card">
+            <h3>Tarifas cerradas y sin sorpresas por hora</h3>
+            <p>Paquetes fijos por producto (desvinculaciones, expediente REPSE) o igualas modulares escalables según plantilla.</p>
+          </article>
+          <article class="card">
+            <h3>Tablero trimestral anónimo para RH</h3>
+            <p>Datos estadísticos confidenciales de salud legal de colaboradores para orientar acciones preventivas contra rotación y ausentismo.</p>
+          </article>
+          <article class="card">
+            <h3>Protección Civil: cumplimiento y prevención</h3>
+            <p>Gestión de tu Programa Interno (PIPC), análisis de riesgos y capacitación de brigadas bajo NOMs-STPS. Te preparamos para tus inspecciones estatales o municipales y atendemos emergencias en piso para reducir el riesgo de suspensiones de línea.</p>
+          </article>
+          <article class="card">
+            <h3>Protección legal: revisión preventiva y defensa en sitio</h3>
+            <p>Auditoría preventiva de expedientes (STPS, SAT, IMSS y REPSE) más intervención jurídica presencial en menos de 60 minutos en Villa de Reyes ante inspecciones sorpresa, accidentes de contratistas o citatorios.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FICHA PREVIA DE CITA VÍA WHATSAPP -->
+    <section id="agendar-cita" class="appointment-section" aria-labelledby="cita-title">
+      <div class="container">
+        <div class="appointment-layout">
+          <div class="appointment-info">
+            <span class="section-eyebrow">Agendamiento directo · Comité de RH</span>
+            <h2 id="cita-title">Agenda tu diagnóstico o clínica en 3 pasos</h2>
+            <ol class="steps-list">
+              <li><strong>Llenas la ficha</strong> con los datos de la planta y la especialidad que necesitas.</li>
+              <li><strong>Se abre WhatsApp</strong> con tu resumen, tu folio de seguimiento y tu Semáforo de Riesgos ya integrados.</li>
+              <li><strong>Confirmamos la fecha</strong> y llegamos a la sesión con la información revisada para no perder tiempo operativo.</li>
+            </ol>
+            <p class="muted">
+              ¿Prefieres escribir directo? <a href="https://wa.me/524445760050?text=Hola%2C%20me%20interesa%20informaci%C3%B3n%20para%20planta%20en%20Parque%20Industrial%20Logistik%20%2F%20SLP." class="js-wa-link" target="_blank" rel="noopener noreferrer">Abre WhatsApp aquí</a>.
+            </p>
+			  
+			  <br>
+			  <p class="muted">
+			  Ver mas opciones para tu empresa</p>
+			  <br>
+			  <p class="svc-cta">
+          <a href="ley-silla.html" class="btn btn-primary btn-hero" target="_blank">Ley silla 2027 - Ver Mas</a>
+          <a href="cotizador.html" class="btn btn-secondary" target="_blank">Cotizador interactivo - Ley silla - Ver Mas</a>
+        </p>
+          </div>
+
+          <div class="wa-form-container">
+            <div class="wa-form-header">
+              <h3>Ficha previa de cita</h3>
+              <p>Se genera un folio <code>CITA-AAAAMMDD-XXXX</code> para dar seguimiento a tu solicitud.</p>
+            </div>
+
+            <p id="citaDraftNotice" class="wa-draft-notice" aria-live="polite" style="display: none;">
+              Borrador recuperado de tu sesión anterior.
+            </p>
+
+            <div class="wa-semaforo-resumen" aria-live="polite">
+              <span>Semáforo adjunto:</span>
+              <strong id="waSemaforoResumen">Autodiagnóstico sin completar</strong>
+            </div>
+
+            <form id="whatsappCitaForm">
+              <div class="wa-form-group">
+                <label for="empresa">Empresa / Planta *</label>
+                <input type="text" id="empresa" placeholder="Nombre de la empresa o planta (Logistik / SLP)" required />
+              </div>
+
+              <div class="wa-form-group">
+                <label for="contacto">Contacto de RH / Gerencia y cargo *</label>
+                <input type="text" id="contacto" placeholder="Ej. Juan Pérez - Gerente de RH" required />
+              </div>
+
+              <div class="wa-form-row">
+                <div class="wa-form-group">
+                  <label for="fecha">Fecha tentativa *</label>
+                  <input type="date" id="fecha" required />
+                </div>
+                <div class="wa-form-group">
+                  <label for="hora">Hora tentativa *</label>
+                  <input type="time" id="hora" required />
+                </div>
+              </div>
+
+              <div class="wa-form-group">
+                <label for="especialidad">Especialidad requerida para la sesión *</label>
+                <select id="especialidad" required>
+                  <option value="" disabled selected>Selecciona una especialidad...</option>
+                  <option value="Laboral / STPS / REPSE">Laboral / STPS / REPSE</option>
+                  <option value="Protección Civil / NOMs / Simulacro">Protección Civil / NOMs / Simulacro</option>
+                  <option value="Corporativo / Contratos">Corporativo / Contratos</option>
+                  <option value="Fiscal">Fiscal</option>
+                  <option value="Penal">Penal</option>
+                  <option value="Administrativo">Administrativo</option>
+                  <option value="Clínica de Salud Jurídica (Colaboradores)">Clínica de Salud Jurídica (Colaboradores)</option>
+                </select>
+              </div>
+
+              <div class="wa-form-group">
+                <label for="objetivo">Objetivo específico de la sesión (máximo 2 puntos) *</label>
+                <textarea id="objetivo" rows="3" placeholder="1. Revisar formato de acta administrativa. 2. Validar contrato de transporte de personal." required></textarea>
+              </div>
+
+              <div class="wa-submit-actions">
+                <button type="submit" class="wa-btn-submit">Agendar vía WhatsApp</button>
+                <button type="button" id="clearCitaBtn" class="wa-btn-clear">Limpiar ficha</button>
+              </div>
+
+              <p class="form-privacy">
+                Usamos estos datos únicamente para agendar y preparar tu sesión. Tu navegador guarda un borrador local que puedes borrar con "Limpiar ficha".
+              </p>
+            </form>
+
+            <!-- Panel de seguimiento -->
+            <div id="panelCopias" class="wa-copias-panel" hidden aria-live="polite" tabindex="-1">
+              <div class="wa-folio-badge" id="textoFolio">FOLIO: ---</div>
+              <p>
+                Se abrió WhatsApp con tu ficha. Si no se abrió,
+                <a id="waFallbackLink" href="#" target="_blank" rel="noopener noreferrer">ábrelo aquí</a>.
+              </p>
+              <div class="wa-actions-grid">
+                <button type="button" class="wa-btn-copia" data-copia="1">Enviar copia a RH</button>
+                <button type="button" class="wa-btn-copia" data-copia="2">Enviar copia a Soporte</button>
+                <button type="button" class="wa-btn-pdf" id="downloadCitaPdf">Descargar PDF con folio</button>
+                <button type="button" class="wa-btn-clearall" id="clearAllBtn">Borrar todo</button>
+              </div>
+              <p class="wa-attach-note" id="pdfStatus">
+                WhatsApp no permite adjuntar archivos desde un enlace: descarga el PDF y adjúntalo en el chat si lo necesitas.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a
+    href="https://wa.me/524445760050?text=Hola%2C%20me%20interesa%20informaci%C3%B3n%20para%20planta%20en%20Parque%20Industrial%20Logistik%20%2F%20SLP.20%Mi Nombre es:"
+    class="wa-float js-wa-link"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Escribir por WhatsApp"
+  >
+    <span aria-hidden="true">WhatsApp</span>
+  </a>
+
+  <!-- PIE DE PÁGINA -->
+  <footer id="pie-pagina" class="site-footer" aria-label="Información de contacto y ubicación">
+    <div class="container">
+      <div class="footer-cta-bar">
+        <div>
+          <strong>Atención directa en Corredor Industrial San Luis Potosí Villa de Reyes</strong>
+          <span>Atención directa en Corredor Industrial San Luis Potosí Matehuala "Verificar tiempos"<br>Diagnóstico Preventivo de 60 min o intervención de 10 min en Comité de RH.</span>
+        </div>
+        <a href="#agendar-cita" class="btn btn-footer-cta">Agendar ficha previa</a>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Abogados en Directo</h3>
+          <p>
+            Enfoque multidisciplinario (Laboral, Corporativo, Fiscal, Civil, Familiar y Penal) en alianza con <strong>Firmas Asociadas Soluciones Jurídicas</strong> <br> <strong>Salazar &amp; Ortega</strong> <br> <strong>PRO-TEC especialistas en Protección Civil.</strong>
+          </p>
+          <!--<p class="footer-contact-person"><strong>David Galarza</strong> · CEO / Abogados en Directo</p>-->
+        </div>
+
+        <div class="footer-col">
+          <h3>Contacto y ubicación</h3>
+          <ul class="footer-list">
+            <li>
+              <strong>Teléfono / WhatsApp:</strong>
+              <a href="tel:+524445760050">444 576 0050</a>
+              <button type="button" class="copy-btn" data-copy-value="4445760050" aria-label="Copiar teléfono">Copiar</button>
+            </li>
+            <li>
+              <strong>Correo:</strong>
+              <a href="mailto:buhojuridico@outlook.es">buhojuridico@outlook.es</a>
+              <button type="button" class="copy-btn" data-copy-value="buhojuridico@outlook.es" aria-label="Copiar correo">Copiar</button>
+            </li>
+            <li><strong>Cobertura:</strong> Corredor Industrial Villa de Reyes San Luis Potosí y Matehuala (verificar tiempos de atención)</li>
+            <li><strong>Oficina matriz:</strong> Tatanacho 738, Fracc. Tangamanga, 78269, San Luis Potosí, México.</li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-qr-col">
+          <h3>Soluciones Juridicas</h3>
+          <div class="qr-car">
+           <!-- <div id="qrContainer" class="qr-svg-box" aria-label="Código QR de WhatsApp"></div>
+            <a
+              id="qrDirectLink"
+              href="https://wa.me/524445760050?text=Hola%2C%20me%20interesa%20informaci%C3%B3n%20para%20planta%20en%20Parque%20Industrial%20Logistik%20%2F%20SLP."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="qr-link"
+            >
+              Abrir chat en WhatsApp
+            </a>
+            <div class="qr-actions">
+              <button type="button" id="downloadQrSvg" class="qr-btn">Descargar SVG</button>
+              <button type="button" id="downloadQrPng" class="qr-btn">Descargar PNG</button>
+            </div>-->
+			  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4350.090681261617!2d-100.99677908851314!3d22.139230379718654!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842a98ba84a33d09%3A0xb8239db2077a0f1f!2sAv.%20Tatanacho%20738%2C%20Tangamanga%2C%2078310%20San%20Luis%20Potos%C3%AD%2C%20S.L.P.!5e1!3m2!1ses!2smx!4v1796940465469!5m2!1ses!2smx" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="yearActual">2026</span> Abogados en Directo · San Luis Potosí, México. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TODO: considera alojar esta librería localmente (assets/qrcode.js) para no depender del CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
