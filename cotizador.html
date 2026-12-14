@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cotizador Previo | Abogados en Directo &amp; Protección Civil SLP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="cotizador.css">
+  <script>document.documentElement.classList.add("js-anim");</script>
+</head>
+<body data-stripe="off">
+  <!--
+    FRANJA DE PRECAUCIÓN (amarillo y negro, bajo el hero y arriba del pie de página)
+    data-stripe en <body>:  "on" animada  ·  "static" fija, sin movimiento  ·  "off" apagada
+    Vista previa sin editar: abre la página con ?stripe=off, ?stripe=static o ?stripe=on
+    Grosor y altura: variables --stripe-h y --stripe-band al final de styles.css
+  -->
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo-leon.png" alt="Abogados en Directo" class="brand-logo" onerror="this.style.display='none'">
+        <div>
+          <strong>Abogados en Directo</strong>
+          <small>&amp; Firmas Asociadas</small>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menú">
+        <span class="menu-toggle__lines"></span>
+      </button>
+
+      <nav class="nav-links" id="navMenu">
+        <a href="index.html">Inicio</a>
+        <a href="#problemas-costos">Riesgos vs. Inversión</a>
+        <a href="#cotizador">Cotizador</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#cotizador" class="btn btn-sm nav-cta">Calcular Estimado</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" data-bg="grid video">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">Parques Logistik · Villa de Reyes y Zona Industrial SLP</span>
+        <h1>Cotizador previo: Blindaje Legal + Protección Civil</h1>
+        <p class="lead">
+          Calcula en menos de 1 minuto un estimado transparente para tu planta. Elige soporte jurídico, gestión ante CEPC/STPS o ambos en paquete integral con tarifa preferencial.
+        </p>
+        <div class="hero-actions">
+          <a href="#cotizador" class="btn btn-primary btn-hero">Armar mi cotización previa</a>
+          <a href="index.html#diagnostico-60" class="btn btn-secondary">Diagnóstico 60 min sin costo</a>
+        </div>
+        <div class="sla-strip">
+          <div class="sla-item">
+            <strong>-12% a -15%</strong>
+            <span>Debajo del tabulador top SLP</span>
+          </div>
+          <div class="sla-item">
+            <strong>100% Oficial</strong>
+            <span>Registro vigente CEPC y STPS</span>
+          </div>
+          <div class="sla-item">
+            <strong>15% Extra</strong>
+            <span>Descuento al contratar dupla</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h2>¿Por qué cotizar en dupla?</h2>
+        <ul class="clean-list">
+          <li><strong>Un solo frente ante inspecciones:</strong> el especialista técnico cumple la NOM/PIPC en piso y el abogado asienta reservas legales en el acta.</li>
+          <li><strong>Sin sorpresas por hora:</strong> tarifas cerradas por evento o igualas mensuales predecibles para presupuesto de planta.</li>
+          <li><strong>Estimado inmediato:</strong> obtén un rango real hoy mismo antes de la visita técnica de ajuste fino.</li>
+        </ul>
+        <a href="#cotizador" class="btn btn-primary" style="width:100%;">Ir al simulador de costos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección 1: Problemas vs. Costos -->
+  <section class="section" id="problemas-costos">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Realidad operativa en SLP</span>
+        <h2>Lo que cuesta reaccionar tarde vs. prevenir con respaldo</h2>
+        <p>En el corredor de Villa de Reyes y San Luis Potosí, una sola observación mal atendida cuesta hasta 20 veces más que un año completo de prevención.</p>
+      </div>
+
+      <div class="cards-3 cost-grid">
+        <article class="card cost-card cost-card--alert">
+          <span class="cost-idx" aria-hidden="true">1</span>
+          <h3>Clausura o paro por Protección Civil</h3>
+          <p class="cost-problem"><strong>Problema:</strong> PIPC vencido, falta de visto bueno CEPC o brigadas sin constancias DC-3.</p>
+          <div class="cost-figure">
+            <span class="cost-figure-label">Multa de hasta</span>
+            <span class="cost-figure-num cost-figure-num--xl"><span class="cost-cur">$</span><span class="count-up" data-to="117310">117,310</span> <small>MXN</small></span>
+            <span class="cost-figure-note">Más el paro de línea: promedio $100,000+ MXN por hora detenida.</span>
+          </div>
+        </article>
+
+        <article class="card cost-card cost-card--alert">
+          <span class="cost-idx" aria-hidden="true">2</span>
+          <h3>Multas STPS y cancelación REPSE</h3>
+          <p class="cost-problem"><strong>Problema:</strong> Expedientes incompletos de contratistas (comedor, limpieza, mantenimiento) o actas administrativas sin valor probatorio.</p>
+          <div class="cost-figure">
+            <span class="cost-figure-label">Sanciones desde</span>
+            <span class="cost-figure-num"><span class="cost-cur">$</span><span class="count-up" data-to="29328">29,328</span> <small>MXN</small></span>
+            <span class="cost-figure-label cost-figure-label--gap">hasta</span>
+            <span class="cost-figure-num cost-figure-num--xxl"><span class="cost-cur">$</span><span class="count-up" data-to="5865500">5,865,500</span> <small>MXN</small></span>
+            <span class="cost-figure-note">Por responsabilidad solidaria.</span>
+          </div>
+        </article>
+
+        <article class="card cost-card cost-card--ok">
+          <span class="cost-idx" aria-hidden="true">3</span>
+          <h3>Fricción entre EHS, RH y Legal</h3>
+          <p class="cost-problem"><strong>Problema:</strong> Despachos tradicionales que cobran por hora y hablan en lenguaje técnico incomprensible para gerencia.</p>
+          <div class="cost-figure">
+            <span class="cost-figure-label">Solución: respuesta en sitio en menos de</span>
+            <span class="cost-figure-num cost-figure-num--xl"><span class="cost-cur">&lt;</span><span class="count-up" data-to="60">60</span> <small>MIN</small></span>
+            <span class="cost-figure-note">Tarifa fija predecible y dictámenes de 1 página.</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección 2: Cotizador Previo Interactivo -->
+  <section class="section section-alt" id="cotizador">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Simulador transparente · Tarifa 2026</span>
+        <h2>Cotizador previo automático para tu planta</h2>
+        <p>Configura los parámetros de tu operación para obtener un estimado preliminar. El ajuste fino se realiza tras el recorrido técnico de 60 minutos.</p>
+      </div>
+
+      <div class="quote-layout">
+        <!-- Columna Izquierda: Controles -->
+        <div class="quote-controls">
+          
+          <!-- Paso 1 -->
+          <div class="quote-step">
+            <span class="quote-step-num">Paso 1 · Selecciona los frentes de servicio</span>
+            <div class="service-selector" role="group" aria-label="Tipo de servicio">
+              <label class="service-option is-selected" data-service="ambos">
+                <input type="radio" name="servicio" value="ambos" checked>
+                <span class="service-badge">Recomendado · -15% dto.</span>
+                <strong>Blindaje Integral (Legal + Protección Civil)</strong>
+                <small>Cobertura completa: soporte jurídico laboral/corporativo + PIPC, brigadas y trámites CEPC.</small>
+              </label>
+
+              <label class="service-option" data-service="legal">
+                <input type="radio" name="servicio" value="legal">
+                <strong>Solo Asesoría y Soporte Legal</strong>
+                <small>Laboral preventivo, auditoría REPSE/STPS, contratos y defensa en inspecciones.</small>
+              </label>
+
+              <label class="service-option" data-service="pc">
+                <input type="radio" name="servicio" value="pc">
+                <strong>Solo Protección Civil y NOMs</strong>
+                <small>Programa Interno (PIPC), análisis de riesgos, visto bueno CEPC, simulacros y DC-3.</small>
+              </label>
+            </div>
+          </div>
+
+          <!-- Paso 2 -->
+          <div class="quote-step">
+            <span class="quote-step-num">Paso 2 · Modalidad de servicio</span>
+            <div class="mode-toggle" role="group" aria-label="Modalidad de contratación">
+              <button type="button" class="mode-btn is-active" data-mode="iguala">
+                <strong>Iguala Mensual</strong>
+                <span>Prevención continua, visitas programadas y atención urgente 24/7</span>
+              </button>
+              <button type="button" class="mode-btn" data-mode="evento">
+                <strong>Por Evento / Proyecto</strong>
+                <span>Pago único por proyecto anual PIPC o paquete cerrado específico</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Paso 3 -->
+          <div class="quote-step">
+            <span class="quote-step-num">Paso 3 · Tamaño de plantilla / escala de nave</span>
+            <div class="scale-grid" role="group" aria-label="Tamaño de empresa">
+              <button type="button" class="scale-btn is-active" data-scale="pyme">
+                <strong>PyME Industrial / Almacén</strong>
+                <span>Menos de 100 colaboradores · Nave estándar</span>
+              </button>
+              <button type="button" class="scale-btn" data-scale="grande">
+                <strong>Planta Manufactura / Grande</strong>
+                <span>100+ colaboradores · Operación multi-turno</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Paso 4 -->
+          <div class="quote-step">
+            <span class="quote-step-num">Paso 4 · Adicionales opcionales</span>
+            <label class="extra-check">
+              <input type="checkbox" id="extraSimulacro">
+              <div>
+                <strong>Simulacro de inspección sorpresa en piso (2 horas)</strong>
+                <small>Auditoría práctica simultánea de abogado + especialista PC verificando caseta, brigadas y expedientes.</small>
+              </div>
+              <span class="extra-price">+$6,500 MXN</span>
+            </label>
+			  <label class="extra-check">
+  <input type="checkbox" id="extraLeySilla">
+  <div>
+    <strong>Implementación y Blindaje Ley Silla 2027 (PC + RIT + NOM-030)</strong>
+    <small>Dictamen de rutas de evacuación, excepciones Anexo Único STPS, ajuste al RIT y roles de pausas.</small>
+  </div>
+  <span class="extra-price">+$11,900</span>
+</label>
+
+            <label class="extra-check">
+              <input type="checkbox" id="extraClinica">
+              <div>
+                <strong>Clínica de Salud Jurídica para colaboradores (Salario Emocional)</strong>
+                <small>Módulo mensual de orientación legal privada en temas familiares/civiles para reducir ausentismo.</small>
+              </div>
+              <span class="extra-price">+$4,500 MXN</span>
+            </label>
+			  
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Panel Sticky -->
+        <aside class="quote-summary" aria-live="polite">
+          <div class="quote-summary-head">
+            <span class="quote-tag" id="summaryModeTag">IGUALA MENSUAL ESTIMADA</span>
+            <span class="quote-discount-pill" id="discountBadge">Ahorro paquete dupla: 15%</span>
+          </div>
+
+          <div class="quote-price-box">
+            <span class="quote-price-label">Rango estimado competitivo (antes de IVA):</span>
+            <div class="quote-price-range" id="priceRangeDisplay">
+              $22,100 – $30,100 <small>MXN / mes</small>
+            </div>
+            <div class="quote-market-ref" id="marketRefDisplay">
+              Referencia mercado alto SLP: <s>$35,000 – $51,000 MXN</s>
+            </div>
+          </div>
+
+          <div class="quote-breakdown">
+            <h4>¿Qué incluye esta configuración?</h4>
+            <ul class="svc-list" id="includedList"></ul>
+          </div>
+
+          <div class="quote-exclusions">
+            <strong>No incluye:</strong> pagos de derechos estatales/municipales, dictámenes de terceros (DRO, UVIE eléctrica/gas), equipo contra incendio ni litigios en tribunales.
+          </div>
+
+          <div class="quote-send-box">
+            <div class="quote-form-fields">
+              <label for="quoteEmpresa">Empresa / Planta *</label>
+              <input type="text" id="quoteEmpresa" placeholder="Ej. Manufacturas Logistik S.A. de C.V." required>
+
+              <label for="quoteSolicitante">Nombre y cargo de quien solicita *</label>
+              <input type="text" id="quoteSolicitante" placeholder="Ej. Ing. Carlos Méndez · Gerente EHS" required>
+            </div>
+
+            <div class="quote-folio-bar" id="quoteFolioBar" hidden>
+              <span class="wa-folio-badge" id="quoteFolioBadge">FOLIO: ---</span>
+              <small id="quotePdfStatus">Cotización generada lista para compartir.</small>
+            </div>
+
+            <div class="quote-actions-stack">
+              <button type="button" class="btn btn-primary" id="downloadQuotePdfBtn" style="width:100%;">
+                Descargar Cotización Preliminar (PDF)
+              </button>
+              <button type="button" class="wa-btn-submit" id="sendQuoteWaBtn">
+                Enviar solicitud por WhatsApp
+              </button>
+            </div>
+          </div>
+
+          <p class="form-privacy">
+            * Cotización preliminar de carácter orientativo. El monto exacto se confirma tras evaluar m² de nave, grado de riesgo y número de contratistas.
+          </p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección 3: Beneficios clave y credenciales -->
+  <section class="section" id="beneficios">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Ventaja estratégica</span>
+        <h2>Beneficios clave de operar con nuestro equipo</h2>
+        <p>Combinamos credenciales oficiales en Protección Civil con experiencia judicial y litigio corporativo en San Luis Potosí.</p>
+      </div>
+
+      <div class="cred-grid">
+        <article class="cred-card">
+          <p class="cred-big"><strong>100%</strong> <span>Vigente</span></p>
+          <h4>Credenciales CEPC y STPS</h4>
+          <p>Nuestro consultor de Protección Civil cuenta con registro oficial ante la CEPC de SLP y registro como agente capacitador externo ante STPS para emitir constancias DC-3 con plena validez.</p>
+        </article>
+
+        <article class="cred-card">
+          <p class="cred-big"><strong>15</strong> <span>Años</span></p>
+          <h4>Criterio de exjueces y postulantes</h4>
+          <p>Redacción de actas administrativas, contratos REPSE y reservas en inspecciones diseñadas por abogados que conocen cómo se valoran las pruebas en juicio.</p>
+        </article>
+
+        <article class="cred-card">
+          <p class="cred-big"><strong>&lt; 60</strong> <span>Minutos</span></p>
+          <h4>Cobertura inmediata en Logistik</h4>
+          <p>Presencia física en menos de 60 minutos en Villa de Reyes y Zona Industrial ante visitas sorpresa, accidentes de contratistas o requerimientos urgentes.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer idéntico al principal -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cta-bar">
+        <div>
+          <strong>¿Prefieres que revisemos tu planta antes de cotizar?</strong>
+          <span>Agenda tu Diagnóstico Legal + Protección Civil de 60 minutos sin costo.</span>
+        </div>
+        <a href="index.html#agendar-cita" class="btn btn-footer-cta">Agendar diagnóstico 60 min</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="yearActual">2026</span> Abogados en Directo &amp; Firmas Asociadas · San Luis Potosí, México.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp (el href lo asigna cotizador.js) -->
+  <a href="#cotizador" id="waFloatLink" class="wa-float" target="_blank" rel="noopener">
+    WhatsApp Directo
+  </a>
+	<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+  <script src="cotizador.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
