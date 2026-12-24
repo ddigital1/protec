@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Defensa Restaurantera SLP | Protocolo ante Inspecciones y Blindaje Legal</title>
+  <meta name="description" content="Guía práctica de actuación en puerta, carpeta preventiva y defensa legal para restauranteros en San Luis Potosí ante inspecciones arbitrarias.">
+
+  <!-- TODO: reemplaza por la URL real del sitio -->
+  <link rel="canonical" href="https://tusitio.com/restaurantes.html">
+  <link rel="icon" href="assets/logo-leon.png" type="image/png">
+
+  <meta property="og:title" content="Defensa Restaurantera SLP | Protocolo ante inspecciones">
+  <meta property="og:description" content="Qué hacer si llegan inspectores o policía a tu restaurante: protocolo en puerta, carpeta preventiva y defensa ante clausuras en San Luis Potosí.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:site_name" content="Abogados en Directo">
+  <meta property="og:url" content="https://tusitio.com/restaurantes.html">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="restaurantes.css">
+  <script>
+    // Animaciones por scroll solo si hay JS; si app.js no arranca en 3 s, el contenido se muestra igual
+    document.documentElement.classList.add("js-anim");
+    setTimeout(function () {
+      if (!document.documentElement.classList.contains("js-ready")) {
+        document.documentElement.classList.remove("js-anim");
+      }
+    }, 3000);
+  </script>
+</head>
+<body data-stripe="off">
+  <!--
+    FRANJA DE PRECAUCIÓN (bajo el hero y arriba del pie de página)
+    data-stripe en <body>:  "on" animada  ·  "static" fija  ·  "off" apagada
+    Vista previa sin editar: ?stripe=off, ?stripe=static o ?stripe=on
+
+    FONDOS ANIMADOS: data-bg acepta, separados por espacio:  grid  video  pattern
+      grid     cuadrícula con bolitas que la recorren
+      video    video de fondo (ruta en app.js, BG_VIDEO_SRC)
+      pattern  imagen con patrón repetido (ruta en app.js, BG_PATTERN_SRC)
+    Ejemplos: data-bg="grid video"   data-bg="grid pattern"   data-bg="grid"
+    Opcionales: data-bg-shade="0.7"  ·  data-bg-balls-color="blue"  ·  data-bg-video-mobile="on"
+    Vista previa sin editar: ?bg=video, ?bg=pattern, ?bg=grid o ?bg=none
+  -->
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo-leon.png" alt="Abogados en Directo" class="brand-logo" width="44" height="44" onerror="this.style.display='none'">
+        <span>
+          <strong>Abogados en Directo</strong>
+          <small>&amp; Firmas Asociadas</small>
+        </span>
+      </a>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir o cerrar menú de navegación">
+        <span class="menu-toggle__lines" aria-hidden="true"></span>
+      </button>
+
+      <nav class="nav-links" id="navMenu" aria-label="Navegación principal">
+       <!-- <a href="index.html">Inicio</a>-->
+        <a href="#protocolo">Protocolo</a>
+        <a href="#limites">Inspección</a>
+        <a href="#carpeta">Preventivos</a>
+        <a href="#defensa">Clausura</a>
+        <a href="#directorio">Quejas</a>
+        <a href="#revision-gratuita" class="btn btn-sm nav-cta">Revisión gratuita</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- HERO -->
+    <section class="hero" data-bg="grid video" data-bg-video-mobile="on">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">Guía de defensa legal y operativa · San Luis Potosí</span>
+          <h1>Que una inspección no se convierta en un atropello: conoce tus derechos y defiende tu negocio.</h1>
+          <p class="lead">
+            Protocolo práctico de actuación en puerta, carpeta preventiva y ruta legal contra revisiones arbitrarias, intimidación policial y clausuras improcedentes.
+          </p>
+          <div class="hero-actions">
+            <!-- ÚNICO ELEMENTO ROJO DE LA PÁGINA -->
+            <a href="#protocolo" class="rs-btn-alert">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                <line x1="12" y1="9" x2="12" y2="13"></line>
+                <line x1="12" y1="17" x2="12.01" y2="17"></line>
+              </svg>
+              ¿Tienes inspectores en tu puerta ahora? Ver protocolo
+            </a>
+            <a href="#revision-gratuita" class="btn btn-primary btn-hero">Solicitar revisión preventiva gratuita</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-labelledby="regla-oro">
+          <h2 id="regla-oro">Regla de oro constitucional (Art. 16)</h2>
+          <ul class="clean-list">
+            <li>Ningún inspector puede entrar a revisar tu establecimiento sin una <strong>orden escrita en original, fundada y motivada</strong> por autoridad competente.</li>
+            <li>La policía <strong>no tiene facultades</strong> de inspección sanitaria ni de Protección Civil.</li>
+          </ul>
+          <a href="#protocolo" class="btn btn-primary" style="width:100%;">Ver qué hacer paso a paso</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CONTEXTO -->
+    <section class="section" aria-labelledby="ctx-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Por qué existe esta guía</span>
+          <h2 id="ctx-title">El derecho a inspeccionar no es licencia para intimidar</h2>
+        </div>
+        <div class="rs-context">
+          <p>En San Luis Potosí, cientos de restaurantes pequeños, medianos y grandes generan empleo todos los días cumpliendo con la ley. Sin embargo, las facultades de verificación administrativa pueden utilizarse de manera discrecional, desproporcionada o como mecanismo de presión contra comerciantes y empresarios independientes.</p>
+          <p>Cuando un operativo llega sin orden clara, con despliegue policial excesivo o buscando pretextos para multar, el desconocimiento juega en tu contra. Esta plataforma ciudadana nace para equilibrar la balanza: darte herramientas claras, legales y pacíficas para <strong>contener abusos en tiempo real</strong>, tener tu negocio blindado documentalmente y saber cómo anular sanciones injustas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROTOCOLO EN PUERTA -->
+    <section class="section rs-dark" id="protocolo" data-bg="grid video" aria-labelledby="proto-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Actuación en tiempo real</span>
+          <h2 id="proto-title">Qué hacer si llegan inspectores (y policía) a tu restaurante</h2>
+          <p>Instrucciones directas para gerentes, encargados de turno y capitanes de meseros. Mantén la calma, nunca uses la fuerza física y documenta todo.</p>
+          <button type="button" class="btn btn-primary rs-print-btn" id="btnImprimir">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6z"/></svg>
+            Descargar / imprimir protocolo de puerta (1 hoja)
+          </button>
+        </div>
+
+        <div class="rs-steps">
+          <article class="rs-step">
+            <span class="rs-step-n" aria-hidden="true">1</span>
+            <span class="rs-tag">Paso 1 · Minuto 0</span>
+            <h3>Contención y grabación inmediata</h3>
+            <ul>
+              <li><strong>Acude a la entrada:</strong> solo el gerente o encargado responsable atiende la diligencia en la puerta.</li>
+              <li><strong>Graba desde el primer segundo:</strong> es legal grabar en audio y video a servidores públicos en ejercicio de sus funciones dentro de tu local.</li>
+              <li><strong>Respalda tu CCTV:</strong> pide a alguien de confianza asegurar las grabaciones de tus cámaras de seguridad.</li>
+            </ul>
+          </article>
+
+          <article class="rs-step">
+            <span class="rs-step-n" aria-hidden="true">2</span>
+            <span class="rs-tag">Paso 2 · Minuto 1</span>
+            <h3>Exige orden y credenciales antes del acceso</h3>
+            <ul>
+              <li><strong>Orden escrita en original:</strong> con firma autógrafa, fecha del día, nombre y domicilio exacto de tu local y objeto específico de revisión (no valen simples "oficios de comisión").</li>
+              <li><strong>Credenciales vigentes:</strong> con fotografía, nombre y adscripción de cada inspector.</li>
+            </ul>
+            <p class="rs-script"><strong>Si no traen orden:</strong> “Con fundamento en el art. 16 Constitucional, no autorizo el ingreso por falta de mandamiento escrito fundado y motivado.”</p>
+          </article>
+
+          <article class="rs-step">
+            <span class="rs-step-n" aria-hidden="true">3</span>
+            <span class="rs-tag">Paso 3 · Límites policiales</span>
+            <h3>Control de elementos armados</h3>
+            <ul>
+              <li><strong>Identifica al mando:</strong> pregunta con calma cuál es el motivo de su presencia, su nombre y número de patrulla.</li>
+              <li><strong>Pide resguardo externo:</strong> deja constancia en video de que es un restaurante familiar sin reporte de violencia y solicita que permanezcan afuera para no causar pánico.</li>
+              <li><strong>Recuerda:</strong> un policía no puede pedir licencias, revisar cocinas ni levantar actas administrativas.</li>
+            </ul>
+          </article>
+
+          <article class="rs-step">
+            <span class="rs-step-n" aria-hidden="true">4</span>
+            <span class="rs-tag">Paso 4 · Cierre del acta</span>
+            <h3>Testigos y firma bajo protesta</h3>
+            <ul>
+              <li><strong>Designa dos testigos:</strong> tienes derecho a nombrar dos personas para presenciar todo el recorrido.</li>
+              <li><strong>Solo copias simples:</strong> nunca entregues permisos originales.</li>
+              <li><strong>Asienta observaciones:</strong> antes de firmar, exige escribir en el acta si hubo intimidación, ausencia de orden o elementos armados sin identificarse. Exige tu copia autógrafa.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUÉ SÍ Y QUÉ NO -->
+    <section class="section" id="limites" aria-labelledby="lim-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Marco legal aplicable</span>
+          <h2 id="lim-title">Conoce los límites exactos de cada autoridad</h2>
+          <p>Diferencia entre una diligencia administrativa válida y un acto arbitrario.</p>
+        </div>
+
+        <div class="rs-table-wrap">
+          <table class="rs-table">
+            <thead>
+              <tr>
+                <th scope="col">Autoridad</th>
+                <th scope="col" class="rs-col-yes">Lo que SÍ puede hacer (legal)</th>
+                <th scope="col" class="rs-col-no">Lo que NO puede hacer (abuso / ilegal)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" data-label="Autoridad"><strong>Inspectores</strong><small>(Coepris, Protección Civil, Comercio)</small></th>
+                <td data-label="Lo que SÍ puede hacer">
+                  <ul class="rs-yes">
+                    <li>Revisar únicamente lo que especifica la orden escrita.</li>
+                    <li>Solicitar copias de permisos relacionados con el objeto de la visita.</li>
+                    <li>Levantar acta circunstanciada frente a dos testigos.</li>
+                  </ul>
+                </td>
+                <td data-label="Lo que NO puede hacer">
+                  <ul class="rs-no">
+                    <li>Entrar sin orden escrita firmada y dirigida a tu establecimiento.</li>
+                    <li>Revisar áreas o rubros distintos a los autorizados en la orden.</li>
+                    <li>Pedir dádivas o amenazar con clausuras verbales sin procedimiento.</li>
+                  </ul>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row" data-label="Autoridad"><strong>Policía / Guardia Civil Estatal</strong></th>
+                <td data-label="Lo que SÍ puede hacer">
+                  <ul class="rs-yes">
+                    <li>Intervenir de inmediato si existe delito en flagrancia o emergencia real.</li>
+                    <li>Dar resguardo preventivo <strong>en el exterior</strong> si existe solicitud formal y riesgo acreditado.</li>
+                  </ul>
+                </td>
+                <td data-label="Lo que NO puede hacer">
+                  <ul class="rs-no">
+                    <li>Ingresar con armas largas y rostros cubiertos a un restaurante familiar sin reporte de violencia.</li>
+                    <li>Pedir licencias del negocio o revisar instalaciones internas.</li>
+                    <li>Ocultar su identificación, gafete o número de unidad.</li>
+                  </ul>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARPETA PREVENTIVA -->
+    <section class="section rs-dark" id="carpeta" data-bg="grid video" aria-labelledby="carp-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Escudo documental</span>
+          <h2 id="carp-title">Documentos que debes tener actualizados y a la mano</h2>
+          <p>Arma hoy mismo tu "Carpeta de Inspección" (física con copias simples y respaldada en la nube) para no dar pretextos técnicos.</p>
+        </div>
+
+        <div class="rs-levels">
+          <article class="rs-level" data-level="1">
+            <div class="rs-meter" role="img" aria-label="Nivel 1 de 3"><i></i><i></i><i></i></div>
+            <span class="rs-level-tag">Nivel 1 · Todos los negocios</span>
+            <h3>Cafeterías, fondas y restaurantes pequeños</h3>
+            <ul class="rs-check">
+              <li>Licencia de Funcionamiento Municipal vigente.</li>
+              <li>Dictamen de Uso de Suelo compatible.</li>
+              <li>Visto Bueno de Protección Civil Municipal vigente.</li>
+              <li>Aviso de Funcionamiento ante Coepris.</li>
+              <li>Certificado de fumigación vigente por empresa autorizada.</li>
+              <li>Extintores cargados, vigentes y señalizados.</li>
+              <li>Botiquín básico y rutas de evacuación visibles.</li>
+            </ul>
+          </article>
+
+          <article class="rs-level" data-level="2">
+            <div class="rs-meter" role="img" aria-label="Nivel 2 de 3"><i></i><i></i><i></i></div>
+            <span class="rs-level-tag">Nivel 2 · Medianos y con alcohol</span>
+            <h3>Restaurantes medianos y venta de bebidas</h3>
+            <ul class="rs-check">
+              <li>Todo lo incluido en el Nivel 1.</li>
+              <li>Licencia Estatal de Venta de Bebidas Alcohólicas vigente y refrendada.</li>
+              <li>Constancias de capacitación en manejo higiénico de alimentos (NOM-251-SSA1).</li>
+              <li>Bitácoras diarias (limpieza, temperaturas de refrigeración y cloración de agua).</li>
+              <li>Dictamen eléctrico y dictamen de gas LP/natural vigente.</li>
+            </ul>
+          </article>
+
+          <article class="rs-level" data-level="3">
+            <div class="rs-meter" role="img" aria-label="Nivel 3 de 3"><i></i><i></i><i></i></div>
+            <span class="rs-level-tag">Nivel 3 · Alto aforo</span>
+            <h3>Establecimientos grandes (según aforo y m²)</h3>
+            <ul class="rs-check">
+              <li>Todo lo incluido en los Niveles 1 y 2.</li>
+              <li>Programa Interno de Protección Civil (PIPC) autorizado y vigente.</li>
+              <li>Constancias de brigadas internas (primeros auxilios, evacuación, incendios).</li>
+              <li>Bitácoras y evidencia de simulacros realizados.</li>
+              <li>Póliza de seguro de responsabilidad civil vigente.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVISIÓN GRATUITA -->
+    <section class="section rs-alt" id="revision-gratuita" aria-labelledby="rev-title">
+      <div class="container">
+        <div class="rs-banner">
+          <div class="rs-banner-text">
+            <span class="eyebrow">Diagnóstico sin costo para el gremio</span>
+            <h2 id="rev-title">¿Dudas sobre tus permisos? Solicita una revisión preventiva gratuita</h2>
+            <p>Una fecha vencida o un documento incompleto es el pretexto perfecto para una multa o clausura. Ponemos a disposición del sector restaurantero una <strong>revisión preventiva gratuita</strong> de tu carpeta administrativa para detectar focos rojos antes de que llegue una inspección.</p>
+            <p class="rs-fine"><em>Alcance: el diagnóstico documental preventivo es 100% gratuito. En caso de requerir representación en juicios de nulidad, amparos o levantamiento de clausuras ya ejecutadas, se cotiza de manera independiente.</em></p>
+          </div>
+          <div class="rs-banner-card">
+            <h3>Abogados en Directo &amp; Soluciones Jurídicas</h3>
+            <p><strong>Dirección:</strong> Av. Tatanacho 738, Fraccionamiento Tangamanga, San Luis Potosí, S.L.P.</p>
+            <p><strong>WhatsApp directo:</strong> 444 576 0050</p>
+            <a href="#" id="btnWaDespacho" class="btn btn-primary js-rs-wa" data-wa="Hola, solicito información para la Revisión Preventiva Gratuita de documentos de mi restaurante." target="_blank" rel="noopener">Agendar revisión por WhatsApp</a>
+            <a href="#" id="linkMapaDespacho" class="rs-map-link btn btn-primary" style="width:100%;" target="_blank" rel="noopener">Ver ubicación en Google Maps</a>
+			  
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEFENSA POSTERIOR -->
+    <section class="section" id="defensa" aria-labelledby="def-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Defensa posterior al acto</span>
+          <h2 id="def-title">Qué hacer si ya te multaron o clausuraron</h2>
+          <p><strong>Advertencia crítica:</strong> jamás rompas ni tapes un sello de clausura; constituye un delito penal y te hace perder la ventaja jurídica. Actúa dentro de estos plazos:</p>
+        </div>
+
+        <div class="rs-timeline">
+          <article class="rs-time">
+            <span class="rs-time-dot" aria-hidden="true">1</span>
+            <span class="rs-time-badge">Primeras 24 a 72 horas</span>
+            <h3>Asegura todas las pruebas</h3>
+            <p>Respalda videos de CCTV y celulares en dos dispositivos, escanea el acta de inspección y anota datos de contacto de los dos testigos.</p>
+          </article>
+          <article class="rs-time">
+            <span class="rs-time-dot" aria-hidden="true">2</span>
+            <span class="rs-time-badge">Plazo: 15 días hábiles</span>
+            <h3>Juicio de Amparo Indirecto</h3>
+            <p>Ante Juzgado de Distrito por violación a los arts. 14, 16 y 21 Constitucionales. Permite pedir la <strong>suspensión provisional</strong> para levantar sellos rápido.</p>
+          </article>
+          <article class="rs-time">
+            <span class="rs-time-dot" aria-hidden="true">3</span>
+            <span class="rs-time-badge">Plazo: 30 días hábiles</span>
+            <h3>Juicio de Nulidad (TEJA)</h3>
+            <p>Ante el Tribunal Estatal de Justicia Administrativa para anular de raíz el acta viciada y cancelar multas económicas improcedentes.</p>
+          </article>
+          <article class="rs-time">
+            <span class="rs-time-dot" aria-hidden="true">4</span>
+            <span class="rs-time-badge">Vías paralelas</span>
+            <h3>CEDH, Fiscalía y Asuntos Internos</h3>
+            <p>Denuncia abuso de autoridad, allanamiento sin orden o uso desproporcionado de la fuerza para sancionar a los funcionarios responsables.</p>
+          </article>
+        </div>
+
+        <div class="rs-templates">
+          <h3>Borradores legales base <small>(listos para copiar y adaptar con tu abogado)</small></h3>
+          <p class="rs-templates-hint">Selecciona el formato que necesites y cópialo directamente a tu editor de texto:</p>
+
+          <div class="rs-tabs" role="tablist" aria-label="Formatos disponibles">
+            <button type="button" class="rs-tab is-active" role="tab" id="tab-cedh" aria-selected="true" aria-controls="tpl-cedh" data-tpl="tpl-cedh">1. Queja ante CEDH SLP</button>
+            <button type="button" class="rs-tab" role="tab" id="tab-teja" aria-selected="false" aria-controls="tpl-teja" data-tpl="tpl-teja" tabindex="-1">2. Estructura juicio de nulidad (TEJA)</button>
+            <button type="button" class="rs-tab" role="tab" id="tab-amparo" aria-selected="false" aria-controls="tpl-amparo" data-tpl="tpl-amparo" tabindex="-1">3. Estructura amparo indirecto</button>
+          </div>
+
+<div id="tpl-cedh" class="rs-tpl is-active" role="tabpanel" aria-labelledby="tab-cedh" tabindex="0">C. PRESIDENTE DE LA COMISIÓN ESTATAL DE DERECHOS HUMANOS DE SAN LUIS POTOSÍ
+P R E S E N T E.
+
+[Nombre completo del promovente], por mi propio derecho [o en representación de _______________], señalando domicilio en _______________ y correo electrónico _______________, comparezco para exponer:
+
+Con fundamento en los artículos 1° y 102, apartado B, de la Constitución Política de los Estados Unidos Mexicanos, presento formal QUEJA por violaciones a derechos humanos atribuibles a elementos de la Secretaría de Seguridad y Protección Ciudadana del Estado (Guardia Civil Estatal) y personal de [Coepris / Protección Civil], consistentes en intimidación, uso desproporcionado de la fuerza pública e injerencia arbitraria.
+
+HECHOS:
+1. El día [fecha], aproximadamente a las [hora] horas, en el restaurante denominado [Nombre], ubicado en [dirección], ingresaron elementos armados con armas largas y el rostro cubierto acompañando a supuestos inspectores.
+2. Los elementos omitieron identificarse con nombre o número de placa visible, generando pánico entre comensales y trabajadores sin existir reporte de violencia ni flagrancia.
+3. [Detallar ausencia de orden escrita, amenazas o irregularidades].
+
+DERECHOS VULNERADOS:
+Legalidad, seguridad jurídica, inviolabilidad del domicilio e integridad personal (arts. 14, 16 y 21 Constitucionales).
+
+PETICIONES:
+PRIMERO. Admitir la presente queja y solicitar informes a las autoridades señaladas para identificar a los elementos participantes.
+SEGUNDO. Dictar medidas cautelares para evitar represalias contra el establecimiento y su personal.
+
+PROTESTO LO NECESARIO · San Luis Potosí, S.L.P., a [fecha].</div>
+
+<div id="tpl-teja" class="rs-tpl" role="tabpanel" aria-labelledby="tab-teja" tabindex="0" hidden>ESTRUCTURA BASE · JUICIO CONTENCIOSO ADMINISTRATIVO DE NULIDAD (TEJA SLP)
+Plazo: 30 días hábiles siguientes a la notificación del acta, multa o clausura.
+
+1. ACTOR: Propietario o representante legal del establecimiento mercantil.
+2. AUTORIDADES DEMANDADAS: Titular de la dependencia inspectora (Coepris / Protección Civil / Comercio), inspectores ejecutores y SSPCE.
+3. ACTO IMPUGNADO: Orden de visita (si existió), acta circunstanciada de inspección de fecha [fecha] y sanciones/clausura derivadas.
+4. CONCEPTOS DE IMPUGNACIÓN:
+   - Violación al art. 16 Constitucional y al Código Procesal Administrativo para el Estado de SLP por falta de fundamentación, motivación o competencia en la orden de visita.
+   - Nulidad lisa y llana por vicios en el procedimiento (frutos de actos viciados): diligencia ejecutada bajo intimidación armada sin facultades legales.
+5. MEDIDA CAUTELAR: Solicitud de suspensión con efectos restitutorios para el levantamiento de sellos de clausura y suspensión del cobro de multas.</div>
+
+<div id="tpl-amparo" class="rs-tpl" role="tabpanel" aria-labelledby="tab-amparo" tabindex="0" hidden>ESTRUCTURA BASE · DEMANDA DE AMPARO INDIRECTO (JUZGADO DE DISTRITO)
+Plazo: 15 días hábiles siguientes al acto reclamado.
+
+1. AUTORIDAD COMPETENTE: Juez de Distrito en el Estado de San Luis Potosí en turno.
+2. ACTOS RECLAMADOS: La orden verbal o escrita de irrupción armada, el allanamiento y ejecución de actos de molestia realizados el [fecha] en [nombre y domicilio del restaurante], así como sus consecuencias de clausura o aseguramiento.
+3. DERECHOS FUNDAMENTALES VIOLADOS:
+   - Art. 14 Constitucional: Privación o afectación de posesiones y derechos sin juicio previo ni formalidades esenciales.
+   - Art. 16 Constitucional: Actos de molestia en domicilio protegido sin mandamiento escrito fundado y motivado.
+   - Art. 21 Constitucional: Incumplimiento de los principios de legalidad, profesionalismo y proporcionalidad en el uso de la fuerza pública.
+4. SUSPENSIÓN DEL ACTO RECLAMADO: Solicitud expresa de suspensión provisional y definitiva para frenar clausuras o nuevas irrupciones fuera de la ley.</div>
+
+          <button type="button" class="btn btn-primary rs-copy" id="btnCopiar">Copiar formato seleccionado</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIRECTORIO -->
+    <section class="section rs-dark" id="directorio" data-bg="grid video" aria-labelledby="dir-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Respaldo gremial e institucional</span>
+          <h2 id="dir-title">¿A quién llamar en San Luis Potosí? Directorio de apoyo</h2>
+          <p>Teléfonos directos de cámaras empresariales que se han pronunciado por el respeto al Estado de derecho e instancias de queja.</p>
+        </div>
+
+        <div class="rs-dir-grid">
+          <article class="rs-dir">
+            <h3>CANIRAC San Luis Potosí</h3>
+            <p>Cámara Nacional de la Industria de Restaurantes y Alimentos Condimentados.</p>
+            <p>Tel: <a href="tel:4442264722">444 226 4722</a></p>
+            <p>Correo: sanluispotosi@canirac.org.mx</p>
+            <p class="rs-dir-addr">Amado Nervo #2000, Col. Polanco / Fuentes del Bosque, SLP.</p>
+          </article>
+
+          <article class="rs-dir">
+            <h3>CANACINTRA San Luis Potosí</h3>
+            <p>Cámara Nacional de la Industria de Transformación.</p>
+            <p>Tel: <a href="tel:4441987800">444 198 7800</a> · WhatsApp: <a href="#" id="linkWaCanacintra" class="js-rs-wa" data-wa-phone="524444950264" data-wa="" target="_blank" rel="noopener">444 495 0264</a></p>
+            <p>Correo: direccion@canacintraslp.org.mx</p>
+            <p class="rs-dir-addr">Av. Chapultepec #1145, Privadas del Pedregal, SLP.</p>
+          </article>
+
+          <article class="rs-dir">
+            <h3>COPARMEX San Luis Potosí</h3>
+            <p>Centro Empresarial de San Luis Potosí.</p>
+            <p>Tel: <a href="tel:4448175700">444 817 5700</a> / <a href="tel:4448175701">444 817 5701</a></p>
+            <p>Correo: direccion@coparmexslp.org.mx</p>
+            <p class="rs-dir-addr">Av. Juan de Oñate #1145, Col. Las Águilas, SLP.</p>
+          </article>
+
+          <article class="rs-dir">
+            <h3>CEDH San Luis Potosí</h3>
+            <p>Comisión Estatal de Derechos Humanos (quejas y medidas cautelares).</p>
+            <p>Tel: <a href="tel:4441985000">444 198 5000</a> · Sin costo: <a href="tel:8002639955">800 263 9955</a></p>
+            <p>Correo: buzonquejas.cedhslp@gmail.com</p>
+            <p class="rs-dir-addr">Mariano Otero #685, Col. Tequisquiapan, SLP.</p>
+          </article>
+        </div>
+
+        <p class="rs-aviso">
+          <strong>Aviso legal:</strong> esta plataforma es una guía informativa de carácter preventivo y ciudadano para el sector restaurantero en San Luis Potosí. <strong>Su contenido se fundamenta en la Constitución Política de los Estados Unidos Mexicanos y la legislación administrativa estatal vigente</strong>, y no sustituye la representación jurídica personalizada en litigios concretos.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cta-bar">
+        <div>
+          <strong>Revisión preventiva documental gratuita</strong>
+          <span>En colaboración con Abogados en Directo &amp; Soluciones Jurídicas · WhatsApp 444 576 0050</span>
+        </div>
+        <a href="#" class="btn btn-footer-cta js-rs-wa" data-wa="Hola, solicito información para la Revisión Preventiva Gratuita de documentos de mi restaurante." target="_blank" rel="noopener">Agendar por WhatsApp</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p><strong>Abogados en Directo &amp; Soluciones Jurídicas</strong></p>
+        <p>Av. Tatanacho 738, Fracc. Tangamanga, San Luis Potosí, S.L.P. · WhatsApp: 444 576 0050</p>
+        <p>© <span id="yearActual">2026</span> Abogados en Directo · San Luis Potosí, México.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" id="waFloatLink" class="wa-float" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    WhatsApp Directo
+  </a>
+
+  <script src="restaurantes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
