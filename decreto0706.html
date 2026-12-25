@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Defensa Jurídica Policial | Decreto 0706 - SLP</title>
+  <meta name="description" content="Orientación y pre-registro para policías municipales de San Luis Potosí: prepara tu expediente, agenda tu cita de firma y defiende tus derechos laborales ante el Decreto 0706.">
+
+  <!-- TODO: reemplaza por la URL real del sitio -->
+  <link rel="canonical" href="https://tusitio.com/decreto0706.html">
+  <link rel="icon" href="assets/logo-leon.png" type="image/png">
+  <meta property="og:title" content="Decreto 0706 | Defensa jurídica policial en SLP">
+  <meta property="og:description" content="Prepara tu expediente y agenda tu cita de firma antes del 15 de enero de 2027.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:site_name" content="Abogados en Directo">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="decreto0706.css">
+  <script>
+    // Animaciones por scroll solo si hay JS; si app.js no arranca en 3 s, el contenido se muestra igual
+    document.documentElement.classList.add("js-anim");
+    setTimeout(function () {
+      if (!document.documentElement.classList.contains("js-ready")) {
+        document.documentElement.classList.remove("js-anim");
+      }
+    }, 3000);
+  </script>
+</head>
+<body data-stripe="off">
+  <!--
+    FRANJA DE PRECAUCIÓN (bajo el hero y arriba del pie de página)
+    data-stripe en <body>:  "on" animada  ·  "static" fija  ·  "off" apagada
+    Vista previa sin editar: ?stripe=off, ?stripe=static o ?stripe=on
+
+    FONDOS ANIMADOS: data-bg acepta, separados por espacio:  grid  video  pattern
+    Ejemplos: data-bg="grid video"   data-bg="grid pattern"   data-bg="grid"
+    Opcionales: data-bg-shade="0.7"  ·  data-bg-balls-color="blue"  ·  data-bg-video-mobile="on"
+    Vista previa sin editar: ?bg=video, ?bg=pattern, ?bg=grid o ?bg=none
+
+    FECHA LÍMITE: se cambia en decreto0706.js (constantes DEADLINE y DEADLINE_LABEL)
+    y en los textos de este archivo que mencionan "15 de enero de 2027".
+  -->
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo-leon.png" alt="Abogados en Directo" class="brand-logo" width="44" height="44" onerror="this.style.display='none'">
+        <span>
+          <strong>Abogados en Directo</strong>
+          <small>&amp; Firmas Asociadas</small>
+        </span>
+      </a>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir o cerrar menú de navegación">
+        <span class="menu-toggle__lines" aria-hidden="true"></span>
+      </button>
+
+      <nav class="nav-links" id="navMenu" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="#implica">¿Qué implica?</a>
+        <a href="#proceso">Cómo funciona</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="#registro" class="btn btn-sm nav-cta">Pre-registro</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" data-bg="grid video" data-bg-video-mobile="on">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">Aviso urgente · San Luis Potosí · Decreto 0706</span>
+
+          <!-- Texto que se escribe solo: ver decreto0706.js (typewriter) -->
+          <h1 class="dp-type" id="dpTitle" aria-label="Defiende tus derechos laborales y tu carrera policial">
+            <span class="dp-type-ghost" aria-hidden="true">Defiende tus derechos laborales y tu carrera policial</span>
+            <span class="dp-type-live" aria-hidden="true"><span class="dp-type-text"></span><span class="dp-caret"></span></span>
+          </h1>
+
+          <p class="lead">
+            El Decreto 0706 (publicado el 21 de diciembre de 2026) permite que el Estado asuma el control operativo y administrativo de las policías municipales. Infórmate, prepara tu expediente y actúa a tiempo.
+          </p>
+          <div class="hero-actions">
+            <a href="#registro" class="btn btn-primary btn-hero">Hacer mi pre-registro</a>
+            <a href="#implica" class="btn btn-secondary btn-hero">¿Qué implica el decreto?</a>
+          </div>
+        </div>
+
+        <aside class="hero-card dp-deadline" aria-labelledby="dp-dl-title">
+          <h2 id="dp-dl-title">Fecha límite de recepción de expedientes</h2>
+          <p class="dp-days" id="dpDays" aria-live="polite">
+            <strong id="dpDaysNum" data-target="">--</strong>
+            <span id="dpDaysLabel">días</span>
+          </p>
+          <p class="dp-date">Cierre: <strong>15 de enero de 2027</strong></p>
+          <p class="dp-note">Para integrar demandas dentro del plazo legal de 30 días.</p>
+          <a href="#registro" class="btn btn-primary" style="width:100%;">Agendar mi cita de firma</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- QUÉ IMPLICA -->
+    <section class="section" id="implica" aria-labelledby="impl-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Lo que cambia</span>
+          <h2 id="impl-title">¿Qué implica el Decreto 0706?</h2>
+        </div>
+
+        <div class="dp-impl-grid">
+          <article class="dp-box dp-box--accent">
+            <h3>No seas una hoja que arrastra el viento</h3>
+            <p>La reforma del <strong>21 de diciembre de 2026</strong> faculta esquemas de <strong>Mando Único o Coordinado</strong> incluso sin solicitud de tu Ayuntamiento:</p>
+            <ul class="dp-check">
+              <li><strong>Cambios unilaterales:</strong> riesgo de modificar tu adscripción o mando sin tu consentimiento.</li>
+              <li><strong>Antigüedad y prestaciones:</strong> blinda tu grado, salario y derechos municipales adquiridos.</li>
+              <li><strong>Término fatal de 30 días:</strong> cerramos recepción el <strong>15 de enero de 2027</strong> para presentar a tiempo.</li>
+            </ul>
+          </article>
+
+          <article class="dp-box dp-box--sede">
+            <h3>Sede de firma y asesoría presencial</h3>
+            <p class="dp-sede-addr">Av. Tatanacho #738, Fracc. Tangamanga</p>
+            <p>San Luis Potosí, S.L.P. · Atención previa cita por bloque horario (lunes a viernes de 10:00 a 14:00 hrs y de 16:00 a 18:00 hrs).</p>
+            <a id="btnMapa" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Ver ubicación en Google Maps</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CÓMO FUNCIONA -->
+    <section class="section dp-dark" id="proceso" data-bg="grid video" aria-labelledby="proc-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Tres pasos</span>
+          <h2 id="proc-title">Así funciona: llegas con todo listo y solo firmas</h2>
+          <p>Revisamos tus documentos antes de que acudas, para que tu demanda ya esté redactada cuando llegues en tu descanso.</p>
+        </div>
+
+        <div class="dp-steps">
+          <article class="dp-step">
+            <span class="dp-step-n" aria-hidden="true">1</span>
+            <h3>Pre-registro y folio</h3>
+            <p>Llenas el formulario, marcas tus 4 documentos y eliges fecha y bloque horario. Se genera tu folio único.</p>
+          </article>
+          <article class="dp-step">
+            <span class="dp-step-n" aria-hidden="true">2</span>
+            <h3>Envías tus 4 PDFs por WhatsApp</h3>
+            <p>Se abre el chat con tus datos y folio. Adjuntas el recibo CFDI, nombramiento, INE y CUIP, y constancia CUP / C3.</p>
+          </article>
+          <article class="dp-step">
+            <span class="dp-step-n" aria-hidden="true">3</span>
+            <h3>Acudes a firmar</h3>
+            <p>Vas a Av. Tatanacho #738 en la fecha y bloque que elegiste. Tu demanda ya estará lista solo para firma.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- REGISTRO + PREGUNTAS -->
+    <section class="section dp-alt" id="registro" aria-labelledby="reg-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Pre-registro</span>
+          <h2 id="reg-title">Pre-registro y cita para firma</h2>
+          <p>Todos los campos marcados con * son obligatorios. Tus datos son confidenciales y solo se usan para tu representación legal.</p>
+        </div>
+
+        <div class="dp-layout">
+          <!-- Preguntas rápidas -->
+          <div class="dp-faq-col" id="preguntas">
+            <h3 class="dp-col-title">Preguntas rápidas</h3>
+
+            <div class="dp-acc">
+              <button type="button" class="dp-acc-btn" id="acc-1" aria-expanded="false" aria-controls="acc-p1">
+                <span>1. ¿Para qué sirve el amparo contra el Decreto 0706?</span><i class="dp-acc-icon" aria-hidden="true"></i>
+              </button>
+              <div class="dp-acc-panel" id="acc-p1" role="region" aria-labelledby="acc-1"><div class="dp-acc-inner"><p>Protege tu estabilidad laboral, grado, percepciones y antigüedad, evitando reubicaciones o cambios de régimen administrativo sin respetar tus garantías constitucionales.</p></div></div>
+            </div>
+
+            <div class="dp-acc">
+              <button type="button" class="dp-acc-btn" id="acc-2" aria-expanded="false" aria-controls="acc-p2">
+                <span>2. ¿Por qué mandar los 4 PDFs antes de ir a firmar?</span><i class="dp-acc-icon" aria-hidden="true"></i>
+              </button>
+              <div class="dp-acc-panel" id="acc-p2" role="region" aria-labelledby="acc-2"><div class="dp-acc-inner"><p>Revisamos tus documentos previamente para avisarte si falta algo o está ilegible. Así, cuando acudas a Av. Tatanacho #738 en tu descanso, tu demanda ya estará redactada y lista solo para firma.</p></div></div>
+            </div>
+
+            <div class="dp-acc">
+              <button type="button" class="dp-acc-btn" id="acc-3" aria-expanded="false" aria-controls="acc-p3">
+                <span>3. ¿Por qué el cierre es el 15 de enero de 2027?</span><i class="dp-acc-icon" aria-hidden="true"></i>
+              </button>
+              <div class="dp-acc-panel" id="acc-p3" role="region" aria-labelledby="acc-3"><div class="dp-acc-inner"><p>La ley otorga 30 días hábiles tras la entrada en vigor. Cerramos el 15 de enero para tener margen suficiente de redacción, firma por bloques y presentación ante los Juzgados de Distrito.</p></div></div>
+            </div>
+
+            <div class="dp-acc">
+              <button type="button" class="dp-acc-btn" id="acc-4" aria-expanded="false" aria-controls="acc-p4">
+                <span>4. ¿Mis datos son confidenciales?</span><i class="dp-acc-icon" aria-hidden="true"></i>
+              </button>
+              <div class="dp-acc-panel" id="acc-p4" role="region" aria-labelledby="acc-4"><div class="dp-acc-inner"><p>Totalmente. Tu folio y documentos se resguardan bajo secreto profesional exclusivo para tu demanda, sin compartir listas con mandos administrativos.</p></div></div>
+            </div>
+			  <div class="dp-acc">
+              <button type="button" class="dp-acc-btn" id="acc-5" aria-expanded="false" aria-controls="acc-p5">
+                <span>5. ¿Me pueden correr o sancionar por firmar el amparo?</span><i class="dp-acc-icon" aria-hidden="true"></i>
+              </button>
+              <div class="dp-acc-panel" id="acc-p5" role="region" aria-labelledby="acc-5"><div class="dp-acc-inner"><p>• No. Promover un juicio de amparo es un derecho constitucional humano; cualquier represalia administrativa por acudir a los tribunales federales constituye una violación grave que puede denunciarse dentro del mismo expediente ante el Juez de Distrito.</p></div></div>
+            </div>
+			  <div class="dp-acc">
+              <button type="button" class="dp-acc-btn" id="acc-6" aria-expanded="false" aria-controls="acc-p6">
+                <span>6. ¿Este amparo es para defender al Alcalde?</span><i class="dp-acc-icon" aria-hidden="true"></i>
+              </button>
+              <div class="dp-acc-panel" id="acc-p6" role="region" aria-labelledby="acc-6"><div class="dp-acc-inner"><p>No. El Ayuntamiento tiene su propia vía legal (Controversia Constitucional). Este amparo es estrictamente para defender tu plaza, tu grado, tu antigüedad y tu sueldo como policía de carrera.</p></div></div>
+            </div>
+			  <div class="dp-acc">
+              <button type="button" class="dp-acc-btn" id="acc-7" aria-expanded="false" aria-controls="acc-p7">
+                <span>7. ¿Qué pasa si el juez dice que todavía no nos afecta porque aún no entra el mando único a la capital?</span><i class="dp-acc-icon" aria-hidden="true"></i>
+              </button>
+              <div class="dp-acc-panel" id="acc-p7" role="region" aria-labelledby="acc-7"><div class="dp-acc-inner"><p>• No se pierde el derecho. Si el juez determina que hay que esperar a un acto concreto, queda a salvo el derecho de volver a presentar el amparo dentro de los 15 días hábiles siguientes al día en que el Consejo Estatal o el Estado emitan la primera orden de intervención o cambio de adscripción en SLP capital.
+</p></div></div>
+            </div>
+          </div>
+
+          <!-- Formulario -->
+          <div class="dp-form-col">
+            <form id="amparoForm" class="dp-form" novalidate>
+              <h3 class="dp-sec-title">1. Datos personales y laborales</h3>
+              <div class="dp-grid-2">
+                <div class="dp-fg">
+                  <label for="nombre">Nombre completo <span class="req">*</span></label>
+                  <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Carlos Pérez López" autocomplete="name" required>
+                </div>
+                <div class="dp-fg">
+                  <label for="grado">Grado o puesto <span class="req">*</span></label>
+                  <input type="text" id="grado" name="grado" placeholder="Ej. Policía Segundo / Oficial" required>
+                </div>
+              </div>
+
+              <div class="dp-grid-2">
+                <div class="dp-fg">
+                  <label for="municipio">Municipio de la corporación <span class="req">*</span></label>
+                  <select id="municipio" name="municipio" required>
+                    <option value="">-- Selecciona municipio --</option>
+                    <option value="San Luis Potosí (Capital)">San Luis Potosí (Capital)</option>
+                    <option value="Soledad de Graciano Sánchez">Soledad de Graciano Sánchez</option>
+                    <option value="Ciudad Valles">Ciudad Valles</option>
+                    <option value="Matehuala">Matehuala</option>
+                    <option value="Rioverde">Rioverde</option>
+                    <option value="Ciudad Fernández">Ciudad Fernández</option>
+                    <option value="Tamazunchale">Tamazunchale</option>
+                    <option value="Ébano">Ébano</option>
+                    <option value="Tamuín">Tamuín</option>
+                    <option value="Villa de Reyes">Villa de Reyes</option>
+                    <option value="Mexquitic de Carmona">Mexquitic de Carmona</option>
+                    <option value="Cerro de San Pedro">Cerro de San Pedro</option>
+                    <option value="Santa María del Río">Santa María del Río</option>
+                    <option value="Otro Municipio de SLP">Otro municipio de SLP</option>
+                  </select>
+                </div>
+                <div class="dp-fg">
+                  <label for="adscripcion">Área / adscripción específica <span class="req">*</span></label>
+                  <input type="text" id="adscripcion" name="adscripcion" placeholder="Ej. Fuerzas Municipales / Policía Vial" required>
+                </div>
+              </div>
+
+              <div class="dp-grid-2">
+                <div class="dp-fg">
+                  <label for="nomina">Número de nómina / empleado <span class="req">*</span></label>
+                  <input type="text" id="nomina" name="nomina" placeholder="Ej. 10458" inputmode="numeric" required>
+                </div>
+                <div class="dp-fg">
+                  <label for="telefono">Teléfono celular (WhatsApp) <span class="req">*</span></label>
+                  <input type="tel" id="telefono" name="telefono" placeholder="10 dígitos (Ej. 4441234567)" maxlength="10" inputmode="numeric" autocomplete="tel-national" required>
+                </div>
+              </div>
+
+              <div class="dp-grid-2">
+                <div class="dp-fg">
+                  <label for="correo">Correo electrónico <span class="req">*</span></label>
+                  <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" autocomplete="email" required>
+                </div>
+                <div class="dp-fg">
+                  <label for="domicilio">Domicilio particular (para la demanda) <span class="req">*</span></label>
+                  <input type="text" id="domicilio" name="domicilio" placeholder="Calle, número, colonia y C.P." autocomplete="street-address" required>
+                </div>
+              </div>
+
+              <h3 class="dp-sec-title">2. Checklist obligatorio de documentos (PDF)</h3>
+              <p class="dp-help dp-help--block">Marca las 4 casillas confirmando que tienes estos PDFs listos en tu teléfono para adjuntarlos en WhatsApp:</p>
+
+              <div class="dp-chk-grid">
+                <label class="dp-chk">
+                  <input type="checkbox" class="doc-check">
+                  <div><strong>1. Último recibo CFDI</strong><span>Percepción, adscripción y nómina legibles.</span></div>
+                </label>
+                <label class="dp-chk">
+                  <input type="checkbox" class="doc-check">
+                  <div><strong>2. Nombramiento / constancia</strong><span>Documento que acredite grado o cargo.</span></div>
+                </label>
+                <label class="dp-chk">
+                  <input type="checkbox" class="doc-check">
+                  <div><strong>3. INE y credencial CUIP</strong><span>Escaneadas por ambos lados en PDF.</span></div>
+                </label>
+                <label class="dp-chk">
+                  <input type="checkbox" class="doc-check">
+                  <div><strong>4. Constancia CUP / C3</strong><span>Certificado Único Policial o evaluación.</span></div>
+                </label>
+              </div>
+
+              <h3 class="dp-sec-title">3. Agenda tu cita para firma (Av. Tatanacho #738)</h3>
+              <div class="dp-grid-2">
+                <div class="dp-fg">
+                  <label for="fechaCita">Fecha para acudir a firmar <span class="req">*</span></label>
+                  <input type="date" id="fechaCita" name="fechaCita" max="2027-01-15" required>
+                  <p class="dp-help">Lunes a viernes hasta el <strong>15/01/2027</strong>. (Cerrado del 31/12/2026 al 04/01/2027).</p>
+                </div>
+                <div class="dp-fg">
+                  <label for="bloqueHorario">Bloque horario (según tu turno) <span class="req">*</span></label>
+                  <select id="bloqueHorario" name="bloqueHorario" required>
+                    <option value="">-- Selecciona un bloque --</option>
+                    <option value="10:00 a 14:00 hrs (Turno Matutino)">Turno matutino: 10:00 a 14:00 hrs</option>
+                    <option value="16:00 a 18:00 hrs (Turno Vespertino)">Turno vespertino: 16:00 a 18:00 hrs</option>
+                  </select>
+                  <p class="dp-help">Organizamos grupos rápidos sin afectar tu descanso.</p>
+                </div>
+              </div>
+
+              <div id="dateError" class="dp-fb dp-fb--err" role="alert" hidden></div>
+              <div id="dateWarning" class="dp-fb dp-fb--warn" role="status" hidden></div>
+              <div id="formError" class="dp-fb dp-fb--err" role="alert" hidden></div>
+
+              <button type="submit" class="dp-submit">Generar folio y enviar por WhatsApp</button>
+            </form>
+
+            <div id="okPanel" class="dp-ok" hidden>
+              <h3>¡Registro listo! Tu folio único es:</h3>
+              <div class="dp-folio" id="displayFolio">SLP-0706-0000</div>
+              <div class="dp-step-box">
+                <p><strong>Paso final obligatorio en WhatsApp:</strong></p>
+                <p>Se abrirá WhatsApp con tus datos y folio listos. <strong>Presiona el ícono del clip en ese mismo chat y adjunta tus 4 archivos PDF</strong> para revisión previa antes de acudir a <strong>Av. Tatanacho #738, Fracc. Tangamanga</strong>.</p>
+              </div>
+              <a id="manualWa" href="#" target="_blank" rel="noopener" class="btn btn-primary">Abrir chat de WhatsApp ahora</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cta-bar">
+        <div>
+          <strong>¿Dudas antes de registrarte?</strong>
+          <span>Escríbenos y te orientamos sobre tu expediente y tu cita de firma.</span>
+        </div>
+        <a href="#" class="btn btn-footer-cta js-dp-wa" data-wa="Hola, tengo dudas sobre el Decreto 0706 y mi expediente." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p><strong>Iniciativa de Orientación y Defensa Jurídica Policial</strong> · Av. Tatanacho #738, Fracc. Tangamanga, San Luis Potosí, S.L.P.</p>
+        <p>La información recabada es estrictamente confidencial para fines de representación legal.</p>
+        <p>© <span id="yearActual">2026</span> Abogados en Directo · San Luis Potosí, México.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" id="waFloatLink" class="wa-float" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <img src="assets/whatsapp-icon.webp" alt="Abogados en Directo" class="brand-logo" width="44" height="44" onerror="this.style.display='none'">
+  </a>
+
+  <script src="decreto0706.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
