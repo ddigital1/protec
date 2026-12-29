@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manual de retardos, faltas y defensa policial | Policía Municipal SLP</title>
+  <meta name="description" content="Qué sanciones aplican por retardos y faltas, cómo deben notificarte, cómo impugnar un arresto o una amonestación y cómo justificar tus faltas. Policía Municipal, Guardia Municipal y Policía Vial de San Luis Potosí.">
+
+  <!-- TODO: reemplaza por la URL real del sitio -->
+  <link rel="canonical" href="https://tusitio.com/manual-disciplinario.html">
+  <link rel="icon" href="assets/logo-leon.png" type="image/png">
+  <meta property="og:title" content="Manual de retardos, faltas y defensa policial | SLP">
+  <meta property="og:description" content="Conoce tus sanciones, tus plazos y cómo defenderte. Pre-diagnóstico con folio por WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:site_name" content="Abogados en Directo">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="manual-disciplinario.css">
+  <script>
+    // Animaciones por scroll solo si hay JS; si no arrancan en 3 s, el contenido se muestra igual
+    document.documentElement.classList.add("js-anim");
+    setTimeout(function () {
+      if (!document.documentElement.classList.contains("js-ready")) {
+        document.documentElement.classList.remove("js-anim");
+      }
+    }, 3000);
+  </script>
+</head>
+<body data-stripe="off">
+  <!--
+    FRANJA DE PRECAUCIÓN: data-stripe en <body>:  "on" animada  ·  "static" fija  ·  "off" apagada
+    FONDOS ANIMADOS: data-bg acepta, separados por espacio:  grid  video  pattern
+    Opcionales: data-bg-shade="0.7"  ·  data-bg-balls-color="blue"  ·  data-bg-video-mobile="on"
+    Vista previa sin editar: ?bg=video|pattern|grid|none  ·  ?stripe=on|static|off
+
+    DATOS DEL DESPACHO Y WHATSAPP: constantes al inicio de manual-disciplinario.js
+    FUNDAMENTOS: los artículos citados son del Reglamento de la SSPC de SLP; que un abogado
+    los confirme contra la versión vigente antes de publicar.
+  -->
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo-leon.png" alt="Abogados en Directo" class="brand-logo" width="44" height="44" onerror="this.style.display='none'">
+        <span>
+          <strong>Abogados en Directo</strong>
+          <small>&amp; Firmas Asociadas</small>
+        </span>
+      </a>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir o cerrar menú de navegación">
+        <span class="menu-toggle__lines" aria-hidden="true"></span>
+      </button>
+
+      <nav class="nav-links" id="navMenu" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="#sanciones">Sanciones</a>
+        <a href="#notificacion">Notificación</a>
+        <a href="#defensa">Defensa</a>
+        <a href="#justificantes">Justificar faltas</a>
+        <a href="#diagnostico" class="btn btn-sm nav-cta">Pre-diagnóstico</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" data-bg="grid video" data-bg-video-mobile="on">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">Guía operativa · SSPC San Luis Potosí</span>
+          <h1>Retardos, faltas y defensa policial: conoce tus sanciones antes de que lleguen</h1>
+          <p class="lead">
+            Para Policía Municipal, Guardia Municipal y Policía Vial de San Luis Potosí capital. Con base en el Reglamento de la Secretaría de Seguridad y Protección Ciudadana: qué te pueden aplicar, cómo deben notificarte y cuánto tiempo tienes para defenderte.
+          </p>
+          <div class="hero-actions">
+            <a href="#diagnostico" class="btn btn-primary btn-hero">Pedir mi pre-diagnóstico</a>
+            <a href="#sanciones" class="btn btn-secondary btn-hero">Ver la tabla de sanciones</a>
+          </div>
+        </div>
+
+        <aside class="hero-card md-rule" aria-labelledby="md-rule-title">
+          <h2 id="md-rule-title">Regla de oro</h2>
+          <p class="md-rule-num" aria-live="off">
+            <strong id="mdRuleNum" data-target="0">0</strong>
+            <span>minutos de tolerancia</span>
+          </p>
+          <p class="md-rule-text">El reglamento interno <strong>no contempla tolerancia</strong>: exige <em>"estricta puntualidad"</em>. Las sanciones son progresivas y más severas que en la iniciativa privada.</p>
+          <a href="#sanciones" class="btn btn-primary" style="width:100%;">Ver qué te pueden aplicar</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 1. SANCIONES -->
+    <section class="section" id="sanciones" aria-labelledby="san-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Sanciones</span>
+          <h2 id="san-title">Consecuencias por retardos y faltas</h2>
+          <p>Las sanciones suben de nivel cuando se acumulan. La barra muestra qué tan grave es cada una.</p>
+        </div>
+
+        <div class="md-table-wrap">
+          <table class="md-table">
+            <caption class="sr-only">Sanciones aplicables por retardos y faltas, con su fundamento</caption>
+            <thead>
+              <tr><th scope="col">Conducta</th><th scope="col">Sanción aplicable</th><th scope="col">Gravedad</th><th scope="col">Fundamento</th></tr>
+            </thead>
+            <tbody>
+              <tr data-level="1">
+                <td data-label="Conducta"><strong>1 retardo</strong> al registro de asistencia</td>
+                <td data-label="Sanción">Amonestación (llamada de atención formal)</td>
+                <td data-label="Gravedad"><span class="md-meter" aria-hidden="true"><i></i></span></td>
+                <td data-label="Fundamento"><span class="md-tag">Art. 149, fracc. I</span></td>
+              </tr>
+              <tr data-level="2">
+                <td data-label="Conducta">No llegar puntual a un <strong>servicio encomendado</strong></td>
+                <td data-label="Sanción">Arresto hasta por <strong>24 horas</strong></td>
+                <td data-label="Gravedad"><span class="md-meter" aria-hidden="true"><i></i></span></td>
+                <td data-label="Fundamento"><span class="md-tag">Art. 156, fracc. XXIII</span></td>
+              </tr>
+              <tr data-level="3">
+                <td data-label="Conducta">Acumular <strong>5 amonestaciones</strong> en un año calendario</td>
+                <td data-label="Sanción">Arresto hasta por <strong>36 horas</strong></td>
+                <td data-label="Gravedad"><span class="md-meter" aria-hidden="true"><i></i></span></td>
+                <td data-label="Fundamento"><span class="md-tag">Art. 157, fracc. II</span></td>
+              </tr>
+              <tr data-level="4">
+                <td data-label="Conducta">Acumular <strong>más de 3 retardos en 30 días</strong> (seguidos o no)</td>
+                <td data-label="Sanción">Suspensión sin goce de sueldo (hasta 30 días) o degradación</td>
+                <td data-label="Gravedad"><span class="md-meter" aria-hidden="true"><i></i></span></td>
+                <td data-label="Fundamento"><span class="md-tag">Art. 162, fracc. XI</span></td>
+              </tr>
+              <tr data-level="2">
+                <td data-label="Conducta"><strong>1 día</strong> de falta injustificada</td>
+                <td data-label="Sanción">Arresto hasta por <strong>12 horas</strong></td>
+                <td data-label="Gravedad"><span class="md-meter" aria-hidden="true"><i></i></span></td>
+                <td data-label="Fundamento"><span class="md-tag">Art. 155, fracc. I</span></td>
+              </tr>
+              <tr data-level="2">
+                <td data-label="Conducta"><strong>2 días consecutivos</strong> de falta injustificada</td>
+                <td data-label="Sanción">Arresto hasta por <strong>24 horas</strong></td>
+                <td data-label="Gravedad"><span class="md-meter" aria-hidden="true"><i></i></span></td>
+                <td data-label="Fundamento"><span class="md-tag">Art. 156, fracc. I</span></td>
+              </tr>
+              <tr data-level="3">
+                <td data-label="Conducta"><strong>3 días consecutivos</strong> de falta injustificada</td>
+                <td data-label="Sanción">Arresto hasta por <strong>36 horas</strong></td>
+                <td data-label="Gravedad"><span class="md-meter" aria-hidden="true"><i></i></span></td>
+                <td data-label="Fundamento"><span class="md-tag">Art. 157, fracc. I</span></td>
+              </tr>
+              <tr data-level="5">
+                <td data-label="Conducta"><strong>3 faltas en un periodo de 30 días</strong> (seguidas o no)</td>
+                <td data-label="Sanción">Destitución o baja definitiva</td>
+                <td data-label="Gravedad"><span class="md-meter md-meter--max" aria-hidden="true"><i></i></span></td>
+                <td data-label="Fundamento"><span class="md-tag">Art. 163, fracc. II</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <aside class="md-note">
+          <strong>Ojo con las incapacidades médicas.</strong>
+          Si presentas <strong>más de 4 incapacidades por enfermedad general</strong>, tus superiores pueden someterlas a revisión y análisis administrativo (<strong>Art. 162, fracc. VII</strong>).
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. NOTIFICACIÓN -->
+    <section class="section md-alt" id="notificacion" aria-labelledby="not-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Notificación</span>
+          <h2 id="not-title">¿Cómo deben notificarte?</h2>
+          <p>Una sanción mal notificada es una sanción que se puede impugnar. Revisa estos tres puntos.</p>
+        </div>
+
+        <div class="md-alert" role="note">
+          <strong>Nunca te niegues a firmar una boleta.</strong>
+          Negarte a recibir o firmar una boleta de arresto o una notificación se castiga por sí solo con <strong>arresto de hasta 36 horas</strong> (Art. 157, fracc. XVIII) o <strong>suspensión sin goce de sueldo</strong> por insubordinación (Art. 162, fracc. XV).
+        </div>
+
+        <div class="md-cols">
+          <article class="md-box">
+            <h3>A. Amonestación <small>Art. 148</small></h3>
+            <ul class="md-check">
+              <li><strong>Privacidad:</strong> tus primeras 3 amonestaciones deben hacerse <strong>en privado</strong>. A partir de la cuarta, se hacen en público frente a elementos de tu mismo rango o superior, <strong>nunca frente a subordinados</strong>.</li>
+              <li><strong>Audiencia previa:</strong> no es automática; debe tramitarse en una sola audiencia sumarísima con garantía de defensa antes de dejar constancia escrita en tu expediente.</li>
+            </ul>
+          </article>
+
+          <article class="md-box">
+            <h3>B. Orden de arresto <small>Arts. 151 a 153</small></h3>
+            <ul class="md-check">
+              <li><strong>Siempre por escrito:</strong> debe indicar el motivo exacto, el fundamento legal y la hora. Si te la dan verbalmente por urgencia, están obligados a ratificarla por escrito a la brevedad.</li>
+              <li><strong>Firma protegiendo tus derechos:</strong> si no estás de acuerdo, firma escribiendo de tu puño y letra:</li>
+            </ul>
+            <div class="md-legend">
+              <code id="mdLegend">Recibí bajo protesta de inconformidad</code>
+              <span>y anota la fecha y la hora</span>
+              <button type="button" class="md-copy" id="mdCopy" data-copy="Recibí bajo protesta de inconformidad">Copiar frase</button>
+            </div>
+          </article>
+
+          <article class="md-box">
+            <h3>C. Suspensión o baja <small>Arts. 22, 36, 162 y 163</small></h3>
+            <ul class="md-check">
+              <li><strong>No es inmediata:</strong> ni tu jefe directo ni el Comisario pueden darte de baja o suspenderte por 30 días por su cuenta.</li>
+              <li><strong>Proceso formal:</strong> primero investiga la <strong>Dirección de Asuntos Internos</strong> (te citarán a declarar) y únicamente la <strong>Comisión de Honor y Justicia</strong> puede resolver la suspensión o la destitución.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. DEFENSA -->
+    <section class="section md-dark" id="defensa" data-bg="grid" aria-labelledby="def-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Defensa</span>
+          <h2 id="def-title">Cómo impugnar una boleta de arresto</h2>
+          <p>Arts. 152 y 153. Son tres pasos, y el orden importa.</p>
+        </div>
+
+        <div class="md-steps">
+          <article class="md-step">
+            <span class="md-step-n" aria-hidden="true">1</span>
+            <h3>Al recibirla</h3>
+            <p>Verifica motivo, artículo y hora. Firma <strong>"bajo protesta"</strong> con fecha y hora, y tómale una foto clara o exige copia en ese instante.</p>
+          </article>
+          <article class="md-step">
+            <span class="md-step-n" aria-hidden="true">2</span>
+            <h3>Cumple el arresto</h3>
+            <p>Por regla disciplinaria (Art. 153), <strong>primero debes cumplir</strong> las 12, 24 o 36 horas impuestas antes de poder impugnarlo.</p>
+          </article>
+          <article class="md-step">
+            <span class="md-step-n" aria-hidden="true">3</span>
+            <h3>Tienes 24 horas</h3>
+            <p>Al salir del arresto tienes <strong>24 horas</strong> para pedir audiencia (por escrito, con acuse) ante el superior que impuso el castigo y presentar tus pruebas.</p>
+          </article>
+        </div>
+
+        <p class="md-win">Si te dan la razón, o ganas el recurso de rectificación, el antecedente se borra de tu expediente personal.</p>
+
+        <article class="md-box md-box--light">
+          <h3>Cómo impugnar una amonestación injusta <small>Art. 148</small></h3>
+          <ul class="md-check">
+            <li><strong>En el momento:</strong> exige tu derecho de audiencia sumarísima (Art. 148, último párrafo) para exponer tus motivos y presentar pruebas antes de que levanten la constancia.</li>
+            <li><strong>Si ya la levantaron sin escucharte:</strong> presenta un escrito de inconformidad ante la <strong>Comisión de Honor y Justicia</strong> y <strong>Asuntos Internos</strong>, alegando violación a tu garantía de audiencia.</li>
+            <li><strong>Abuso del mando:</strong> aplicar correctivos disciplinarios injustificados de forma dolosa es falta grave del superior (<strong>Art. 162, fracc. XXIII</strong>).</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. JUSTIFICAR FALTAS -->
+    <section class="section" id="justificantes" aria-labelledby="jus-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Justificantes</span>
+          <h2 id="jus-title">Cómo justificar tus faltas</h2>
+          <p>Una falta justificada a tiempo no se vuelve arresto. Lo que importa es el documento y el acuse.</p>
+        </div>
+
+        <div class="md-cols md-cols--3">
+          <article class="md-box">
+            <h3>Documentos válidos</h3>
+            <p>Incapacidad médica oficial (IMSS, ISSSTE o servicios médicos autorizados por el Ayuntamiento u Oficialía Mayor), permisos autorizados por escrito (Art. 127) o pruebas documentales de fuerza mayor: partes de accidente, actas ministeriales, urgencias hospitalarias.</p>
+            <p class="md-small"><em>Una receta particular por sí sola no basta; debes validarla institucionalmente.</em></p>
+          </article>
+          <article class="md-box">
+            <h3>Entrega con acuse <small>24 a 48 horas</small></h3>
+            <p>Entrega el original y quédate con <strong>copia firmada y sellada de recibido</strong>, tanto en tu área operativa como en la <strong>Jefatura de Recursos Humanos</strong> (Art. 70, fracc. I).</p>
+          </article>
+          <article class="md-box md-box--accent">
+            <h3>Si ya te citó Asuntos Internos</h3>
+            <p><strong>No vayas solo.</strong> Acude de inmediato a la defensoría de oficio para que te asignen un abogado defensor o, si lo prefieres, escríbenos por WhatsApp para una asesoría presencial sin costo.</p>
+            <a href="#" class="btn btn-primary btn-sm js-md-wa" data-wa="Hola, me citó Asuntos Internos y necesito asesoría.">Escribir por WhatsApp</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PRE-DIAGNÓSTICO -->
+    <section class="section md-alt" id="diagnostico" aria-labelledby="diag-title">
+      <div class="container">
+        <div class="section-head md-print-hide">
+          <span class="eyebrow">Pre-diagnóstico</span>
+          <h2 id="diag-title">Pre-diagnóstico y pase a firma</h2>
+          <p>Completa tus datos y envíalos por WhatsApp al despacho para generar tu <strong>folio</strong> y tu <strong>ficha en PDF</strong>, lista para firmar. Los campos con * son obligatorios.</p>
+        </div>
+
+        <div class="md-layout md-print-hide">
+          <aside class="md-side">
+            <h3 class="md-col-title">Antes de enviar</h3>
+            <ul class="md-check md-check--sm">
+              <li>Ten a la mano la fecha y la hora aproximada del hecho.</li>
+              <li>Si te notificaron por escrito, ten la boleta a la vista: te servirá para describir cómo te notificaron.</li>
+              <li>Si faltaste, ten tu justificante y el acuse de entrega.</li>
+              <li>Mientras más claro el resumen de hechos, más rápido te orientamos.</li>
+            </ul>
+          </aside>
+
+          <div class="md-form-col">
+            <form id="mdForm" class="md-form" novalidate>
+              <div class="md-grid-2">
+                <div class="md-fg md-full">
+                  <label for="nombre">Nombre completo del elemento <span class="req">*</span></label>
+                  <input type="text" id="nombre" autocomplete="name" placeholder="Ej. Juan Pérez López">
+                </div>
+                <div class="md-fg">
+                  <label for="telefono">Teléfono / WhatsApp <span class="req">*</span></label>
+                  <input type="tel" id="telefono" inputmode="numeric" autocomplete="tel" placeholder="10 dígitos, ej. 444 123 4567">
+                </div>
+                <div class="md-fg">
+                  <label for="correo">Correo electrónico <span class="req">*</span></label>
+                  <input type="email" id="correo" autocomplete="email" placeholder="elemento@correo.com">
+                </div>
+                <div class="md-fg">
+                  <label for="cargo">Grado o cargo <span class="req">*</span></label>
+                  <input type="text" id="cargo" placeholder="Ej. Policía Tercero">
+                </div>
+                <div class="md-fg">
+                  <label for="corporacion">Corporación <span class="req">*</span></label>
+                  <select id="corporacion">
+                    <option value="">Selecciona...</option>
+                    <option>Policía Municipal</option>
+                    <option>Guardia Municipal</option>
+                    <option>Policía Vial</option>
+                    <option>Área Operativa / Admva SSPC</option>
+                  </select>
+                </div>
+                <div class="md-fg">
+                  <label for="turno">Turno <span class="req">*</span></label>
+                  <select id="turno">
+                    <option value="">Selecciona turno...</option>
+                    <option>Matutino</option>
+                    <option>Vespertino</option>
+                    <option>Nocturno</option>
+                    <option>24x24 / Guardia</option>
+                    <option>12x24</option>
+                    <option>Administrativo</option>
+                  </select>
+                </div>
+                <div class="md-fg">
+                  <label for="sector">Sector, comandancia o área <span class="req">*</span></label>
+                  <input type="text" id="sector" placeholder="Ej. Sector Centro / Sur / Vialidad">
+                </div>
+                <div class="md-fg md-full">
+                  <label for="fechaHechos">Fecha y hora aproximada del hecho <span class="req">*</span></label>
+                  <input type="datetime-local" id="fechaHechos">
+                </div>
+                <div class="md-fg md-full">
+                  <label for="situacion">¿Qué situación ocurrió? <span class="req">*</span></label>
+                  <select id="situacion">
+                    <option value="">Selecciona el motivo principal...</option>
+                    <option value="retardo_simple">1 retardo al registro de asistencia</option>
+                    <option value="retardo_servicio">No llegar puntual a un servicio encomendado</option>
+                    <option value="acumulacion_retardos">Más de 3 retardos o 5 amonestaciones acumuladas</option>
+                    <option value="falta_1">1 día de falta injustificada</option>
+                    <option value="falta_2_3">2 o 3 días consecutivos de falta (o 3 en 30 días)</option>
+                    <option value="boleta_arresto">Me impusieron o quieren aplicar boleta de arresto</option>
+                    <option value="amonestacion">Me aplicaron amonestación (en público o sin audiencia)</option>
+                    <option value="incapacidades">Revisión o rechazo de incapacidades médicas (más de 4)</option>
+                    <option value="citatorio_ai">Citatorio de Asuntos Internos o Comisión de Honor</option>
+                  </select>
+                </div>
+                <div class="md-fg md-full">
+                  <label for="notifEstado">¿Cómo te notificaron o actuó el mando? <span class="req">*</span></label>
+                  <select id="notifEstado">
+                    <option value="">Selecciona cómo te notificaron...</option>
+                    <option value="escrito_bajo_protesta">Por escrito y firmé "bajo protesta"</option>
+                    <option value="escrito_normal">Por escrito y firmé normal (sin leyenda)</option>
+                    <option value="solo_verbal">Solo verbalmente (no me entregaron escrito)</option>
+                    <option value="sin_audiencia">Levantaron acta o amonestación sin escucharme</option>
+                    <option value="negativa_firmar">Me negué a firmar o me presionan para firmar</option>
+                    <option value="citatorio_oficial">Recibí citatorio oficial con fecha de audiencia</option>
+                  </select>
+                </div>
+                <div class="md-fg md-full">
+                  <label for="notas">Resumen breve de los hechos (opcional)</label>
+                  <textarea id="notas" rows="3" placeholder="Ej. Tuve una urgencia médica familiar, entregué copia en RH pero el comandante no la aceptó..."></textarea>
+                </div>
+              </div>
+
+              <div id="formError" class="md-fb" role="alert" hidden></div>
+
+              <details class="md-priv">
+                <summary>Aviso de privacidad (léelo antes de enviar)</summary>
+                <div class="md-priv-body">
+                  <p><strong>Responsable.</strong> Abogados en Directo, con domicilio en Av. Tatanacho #738, Fraccionamiento Tangamanga, C.P. 78239, San Luis Potosí, S.L.P., es responsable del tratamiento de tus datos personales, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.</p>
+                  <p><strong>Datos que recabamos.</strong> Nombre, teléfono, correo, grado o cargo, corporación, turno, sector o comandancia, y la información que nos des sobre hechos o procedimientos disciplinarios.</p>
+                  <p><strong>Para qué los usamos.</strong> Solo para elaborar tu ficha de pre-diagnóstico y tu folio, evaluar tus plazos de defensa, brindarte asesoría o representación jurídica y contactarte por WhatsApp, llamada o correo.</p>
+                  <p><strong>Confidencialidad.</strong> Tu información está protegida por el secreto profesional abogado-cliente y no la compartimos con tus superiores, dependencias ni terceros sin tu consentimiento, salvo las autoridades ante las que se tramite tu defensa.</p>
+                  <p><strong>Tus derechos.</strong> Puedes acceder, rectificar o cancelar tus datos, oponerte a su uso o revocar tu consentimiento acudiendo a nuestro domicilio o escribiendo al 444 576 0050.</p>
+                  <p class="md-priv-date">Última actualización: diciembre de 2026.</p>
+                </div>
+              </details>
+              <label class="md-chk">
+                <input type="checkbox" id="avisoOk">
+                <div><strong>He leído el aviso de privacidad</strong><span>Es obligatorio para enviar tu pre-diagnóstico.</span></div>
+              </label>
+
+              <button type="submit" class="md-submit">Enviar por WhatsApp y generar folio</button>
+            </form>
+
+            <div id="okPanel" class="md-ok" hidden>
+              <h3>¡Datos enviados! Tu folio es:</h3>
+              <div class="md-folio" id="displayFolio">SLP-2026-0000</div>
+              <p>Se abrió WhatsApp con tus datos. Abajo está tu ficha: descárgala o imprímela para llevarla a firma.</p>
+              <div class="md-ok-actions">
+                <button type="button" class="md-pdf" id="mdPrint">Descargar o imprimir ficha PDF</button>
+                <a id="manualWa" href="#" target="_blank" rel="noopener">¿No se abrió WhatsApp? Ábrelo aquí</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ficha (se imprime sola) -->
+        <div id="resultado-ficha" class="md-ficha" hidden>
+          <div class="md-ficha-head">
+            <div>
+              <div class="md-ficha-firm">Abogados en Directo</div>
+              <div class="md-ficha-title">Ficha de pre-diagnóstico disciplinario policial</div>
+              <div class="md-ficha-addr">Av. Tatanacho #738, Fracc. Tangamanga, C.P. 78239, San Luis Potosí, S.L.P. · Tel. 444 576 0050</div>
+            </div>
+            <div class="md-ficha-folio">
+              <div class="md-folio" id="out-folio">SLP-2026-0000</div>
+              <div class="md-ficha-date" id="out-fecha-emision"></div>
+            </div>
+          </div>
+
+          <div id="out-semaforo" class="md-sem"></div>
+
+          <table class="md-data">
+            <tr><th>Elemento</th><td id="out-nombre"></td><th>Grado o cargo</th><td id="out-cargo"></td></tr>
+            <tr><th>Teléfono</th><td id="out-telefono"></td><th>Correo</th><td id="out-correo"></td></tr>
+            <tr><th>Corporación</th><td id="out-corporacion"></td><th>Turno / sector</th><td id="out-turno-sector"></td></tr>
+            <tr><th>Fecha del hecho</th><td id="out-fecha-hecho"></td><th>Notificación</th><td id="out-notificacion"></td></tr>
+            <tr><th>Motivo</th><td id="out-situacion" colspan="3"></td></tr>
+          </table>
+
+          <table class="md-data md-data--cross">
+            <thead><tr><th>Infracción aparente y sanción posible</th><th>Posibles violaciones al procedimiento</th></tr></thead>
+            <tbody><tr><td id="out-art-elemento"></td><td id="out-art-autoridad"></td></tr></tbody>
+          </table>
+
+          <div class="md-ficha-notes"><strong>Observaciones del elemento:</strong> <span id="out-notas"></span></div>
+
+          <div class="md-sign">
+            <p>El suscrito declara bajo protesta de decir verdad que los datos asentados en esta ficha corresponden a los hechos ocurridos, y solicita la revisión jurídica y la representación profesional de Abogados en Directo, conforme a su aviso de privacidad.</p>
+            <div class="md-sign-line"></div>
+            <strong id="firma-nombre"></strong>
+            <span>Firma de conformidad y solicitud de atención</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cta-bar">
+        <div>
+          <strong>Atención urgente</strong>
+          <span>Av. Tatanacho #738, Fracc. Tangamanga, C.P. 78239, San Luis Potosí, S.L.P.</span>
+        </div>
+        <a href="#" class="btn btn-footer-cta js-md-wa" data-wa="Hola Abogados en Directo, solicito asesoría legal urgente sobre el Reglamento Disciplinario de la SSPC SLP." target="_blank" rel="noopener">WhatsApp directo: 444 576 0050</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p><strong>Manual informativo</strong> basado en el Reglamento de la Secretaría de Seguridad y Protección Ciudadana de San Luis Potosí. No sustituye la asesoría de un abogado sobre tu caso.</p>
+        <p><a id="btnMapa" href="#" target="_blank" rel="noopener noreferrer">Ver ubicación en Google Maps</a></p>
+        <p>© <span id="yearActual">2026</span> Abogados en Directo · San Luis Potosí, México.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" id="waFloatLink" class="wa-float" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    WhatsApp Directo
+  </a>
+
+  <script src="manual-disciplinario.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
